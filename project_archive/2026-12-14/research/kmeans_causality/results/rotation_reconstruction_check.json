@@ -1,0 +1,7 @@
+{
+  "max_reconstruction_error": 2.384185791015625e-06,
+  "max_latent_rotation_error": 7.82310962677002e-08,
+  "max_norm_error": 3.725290298461914e-08,
+  "shrink_loss_error": 0.0,
+  "rows": 64
+}

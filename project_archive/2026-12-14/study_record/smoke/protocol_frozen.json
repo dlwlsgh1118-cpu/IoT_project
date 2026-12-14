@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "created_utc": "2026-11-29T17:05:14.615347+00:00",
+  "jobs": [
+    {
+      "domain": "noniid-10-Client_Data",
+      "semantics": "serial",
+      "split": 20261130,
+      "seed": 0,
+      "kind": "norm",
+      "lambda": 10.0,
+      "id": "job_00"
+    }
+  ],
+  "primary": "raw K3 minus raw K1 and standardized K3 minus standardized K1",
+  "original_branch_contrast": "raw K3 minus standardized K1; confounded by metric scaling",
+  "fixed_endpoints": "Round 20, 100 local epochs maximum, patience3 per client; never select rounds with test AUC",
+  "split": "Global feature-hash groups: train40%, validation10%, server-dev20%, radius10%, threshold-calibration10%, old-test10%",
+  "independent_feature_roles": true,
+  "duplicate_policy": "Exact normal features always stay in one role across clients. New-normal rows matching any non-test normal role are removed.",
+  "calibration": "Thresholds fixed by independent normal q95/q99; test old/new FPR reported separately",
+  "representation": "Original 115-50-11 SAE; norm loss and explicitly labeled squared/lambda controls; MSEAvg. Parallel and upstream sequential semantics are distinct factors.",
+  "backend": "Inspectable NumPy Lloyd k-means++, 10 restarts, seed42; not bitwise sklearn KMeans",
+  "candidates": "K1/2/3/4/6/8 x raw/std; K3 shrinkage-radius (n/(n+30)); diagonal-GMM3; covariance shrinkage0.1",
+  "selection": "No test-based candidate selection. All predefined outcomes retained; exploratory secondary methods are labeled.",
+  "data_notice": "Prepared N-BaIoT virtual clients. IID/Non-IID folder names retained. No physical-device causality or external-dataset generalization is asserted.",
+  "source_sha256": "af2a00dc5bb0c351e881ba76579dcd6979cb89c5536a46019b7ebd45dab4db4f",
+  "campaign_sha256": "626c0ed01f5c86ea90ebc50fc1b860fc03e036377da578b868dfe3a7faf14ece",
+  "numpy": "2.5.4",
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU"
+}

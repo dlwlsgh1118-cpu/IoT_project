@@ -1,0 +1,11 @@
+{
+  "closeout_date": "2026-12-14",
+  "repository": "https://github.com/leejinho1118/IoT_project2",
+  "base_commit": "a26af4344a39357664f040548561f34bd809ad22",
+  "archive_branch": "archive/project-closeout-2026-12-14",
+  "research_source_commit": "faef4d6f3ddf9f243199c7b825457002e62a3f51",
+  "workspace": "C:\\Users\\dlwls\\OneDrive\\문서\\ChatGPT\\IOT프로젝트2",
+  "external_study_root": "C:\\Users\\dlwls\\LocalProjects\\fedmse_kmeans_20261130",
+  "scope": "Preservation and documentation only; no new training or modification of frozen research sources.",
+  "external_data": "Raw CSV datasets, large latent arrays and Python environments remain outside Git. Completed checkpoints and experimental evidence are in the preserved research ZIP."
+}

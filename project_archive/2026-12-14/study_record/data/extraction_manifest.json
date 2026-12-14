@@ -1,0 +1,369 @@
+{
+  "archives": [
+    "C:\\Users\\dlwls\\LocalProjects\\fedmse\\Data\\Prepared_dataset.z01",
+    "C:\\Users\\dlwls\\LocalProjects\\fedmse\\Data\\Prepared_dataset.zip"
+  ],
+  "files": [
+    {
+      "path": "IID-10-Client_Data\\Client-1\\abnormal\\data.csv",
+      "bytes": 3753388,
+      "sha256": "ff9143d1b7ff61694a587e2875e03955a01aefac7b4a621678349ce93d2d3f4b",
+      "zip_crc": 411007008
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-1\\normal\\data.csv",
+      "bytes": 1941244,
+      "sha256": "848a834e1e92303f591970d23a04be0ae896255c7eda10dbca0d7e2b6b9fb248",
+      "zip_crc": 2953322800
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-1\\test_normal\\data.csv",
+      "bytes": 1590692,
+      "sha256": "972edbcf9359004ad45d2cb42d207738f6f0f9d7a2d73f6f0a7723996266f89b",
+      "zip_crc": 993434675
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-10\\abnormal\\data.csv",
+      "bytes": 3712995,
+      "sha256": "5ec8c7ce87c61e69bc6316a88be862e9511f20d922e5cff4310be29c99d4a3fa",
+      "zip_crc": 1404552389
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-10\\normal\\data.csv",
+      "bytes": 1962006,
+      "sha256": "b5c561a453a825e9e95968f3d757fff1deb625c65f5dacd50b1d8de13d62b218",
+      "zip_crc": 551985188
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-10\\test_normal\\data.csv",
+      "bytes": 1590582,
+      "sha256": "a83186ebb9c66fa8906dc6735099124f5529e01830a5182222469004a17e8958",
+      "zip_crc": 1981305909
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-2\\abnormal\\data.csv",
+      "bytes": 3787535,
+      "sha256": "ed697f64c4def3f41cb72dd2b8a7aa7d094c8c84c7dcb4f5521cad7521bc58ad",
+      "zip_crc": 2296726929
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-2\\normal\\data.csv",
+      "bytes": 1899285,
+      "sha256": "83245e057bd4815608d3f4ffb9d2e25090e1db82b46c7d8ba0e114716ac97b39",
+      "zip_crc": 932329323
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-2\\test_normal\\data.csv",
+      "bytes": 1590518,
+      "sha256": "966e9697171bdb53bfb488b30851096db86115ddba78a783fab34d9795d66026",
+      "zip_crc": 655289598
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-3\\abnormal\\data.csv",
+      "bytes": 3788525,
+      "sha256": "3876cd44c72625a45ca317ead10ea6546fb60778d112625ff9bbb1239816479f",
+      "zip_crc": 35729721
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-3\\normal\\data.csv",
+      "bytes": 1921576,
+      "sha256": "48499e7c5aeaf845a65b2b89e341c6f49b0781bbe41d20b45085b27c1583784f",
+      "zip_crc": 3679054118
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-3\\test_normal\\data.csv",
+      "bytes": 1590817,
+      "sha256": "af6d8d79b8135d1ede6f254d49d4305a76204c019198d688d4e21998de9acc47",
+      "zip_crc": 3068866026
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-4\\abnormal\\data.csv",
+      "bytes": 3812436,
+      "sha256": "c45ecfe91890f26a24663e011797809664d71b648c2f6d2306efb7c55042670b",
+      "zip_crc": 1380353161
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-4\\normal\\data.csv",
+      "bytes": 1897804,
+      "sha256": "39ef6bd97dfd757a3b79a44fab018ac60eee055f1a63b6a1314ad241b6275870",
+      "zip_crc": 70963602
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-4\\test_normal\\data.csv",
+      "bytes": 1590692,
+      "sha256": "4af8664539565f33c3a43c3e76d9b308279cdadb09ca3cb235e6e4206cfef271",
+      "zip_crc": 420302221
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-5\\abnormal\\data.csv",
+      "bytes": 3619342,
+      "sha256": "09523faa58d0d4c95f1c25a3a684b86194cdf4411c7b1939ac93525075a6a093",
+      "zip_crc": 1977333876
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-5\\normal\\data.csv",
+      "bytes": 1894432,
+      "sha256": "e46bbd6a62edd7b23b28021761c3bf907e084c10ae64ea21bc237b82a19140f2",
+      "zip_crc": 216221391
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-5\\test_normal\\data.csv",
+      "bytes": 1590657,
+      "sha256": "0fae66582caecdbae314506a7ccf96a30c8a1cb74c65018f768afd786847d6f1",
+      "zip_crc": 875352320
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-6\\abnormal\\data.csv",
+      "bytes": 3710228,
+      "sha256": "a6d219179944f36d6c7eaf7e2154bbffa677c6db86cee53e3155fc25ec801774",
+      "zip_crc": 1617282796
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-6\\normal\\data.csv",
+      "bytes": 1907397,
+      "sha256": "d222b3fade619d4cb228d0fd394971f4b9b626706ed4b757eaa8181da0b5f366",
+      "zip_crc": 1730183986
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-6\\test_normal\\data.csv",
+      "bytes": 1590844,
+      "sha256": "d1e79f41d737b84fabc074f9cb7424f278891b966e6899dc47014c0907e159d7",
+      "zip_crc": 1726930452
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-7\\abnormal\\data.csv",
+      "bytes": 3674698,
+      "sha256": "c293c394f281aff4570ba4d6de47a19892b32d648b12ba233065f8c654427ffb",
+      "zip_crc": 1009705337
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-7\\normal\\data.csv",
+      "bytes": 1907510,
+      "sha256": "4e52bb5da855ea1305afa0e36a139326911fa6d449df620a5e55e78e7d28f497",
+      "zip_crc": 2989940621
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-7\\test_normal\\data.csv",
+      "bytes": 1590966,
+      "sha256": "0bedf4935434a99fa03f7897a680e01931a3fb7920a8342c1bf6981a88c9aa11",
+      "zip_crc": 1411983149
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-8\\abnormal\\data.csv",
+      "bytes": 3697646,
+      "sha256": "b4d2a9a26b9b15871acede15bcae23b824090220ec4158147620d560e1b46545",
+      "zip_crc": 1411898126
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-8\\normal\\data.csv",
+      "bytes": 1919967,
+      "sha256": "32fe8e0d918b8a09f32fe18a3cff81fc1d468f29b7ee5825b10a5dcf727c1d44",
+      "zip_crc": 3834417724
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-8\\test_normal\\data.csv",
+      "bytes": 1590720,
+      "sha256": "35fc00eed9985a827b94abff6e397294b002537434e7799476b693eceb43680a",
+      "zip_crc": 3923703020
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-9\\abnormal\\data.csv",
+      "bytes": 3690144,
+      "sha256": "85a84efd9c83ed03ab8a204b37d556ad093af49f042bdf13769de831105cdcf3",
+      "zip_crc": 2131325394
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-9\\normal\\data.csv",
+      "bytes": 1902205,
+      "sha256": "573bdf464d92c16a48b4b0b9ffb3383ab98100b5e3ce4d4a21ccd14f16408c0b",
+      "zip_crc": 1492952971
+    },
+    {
+      "path": "IID-10-Client_Data\\Client-9\\test_normal\\data.csv",
+      "bytes": 1590507,
+      "sha256": "7bc83030913e15b64fde725b563ae8124250805ee7a27164bcbf922cad9f483f",
+      "zip_crc": 3442029853
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-1\\abnormal\\data.csv",
+      "bytes": 3885218,
+      "sha256": "9486c3b551a524af87919ef8e3301123f36a5ab32692a207c868429ca45f9781",
+      "zip_crc": 2219531279
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-1\\normal\\data.csv",
+      "bytes": 1353144,
+      "sha256": "bdb6716ba7310a49a63cc2e0ed2ad85c6d6720ddadc67f6d61c796eae747e5fb",
+      "zip_crc": 3168457992
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-1\\test_normal\\data.csv",
+      "bytes": 619136,
+      "sha256": "0ca06bfc3bd62564b0eef2a75e1e4943fc06e43dd8af030ff126404417dce1f1",
+      "zip_crc": 2279754832
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-10\\abnormal\\data.csv",
+      "bytes": 1581133,
+      "sha256": "f49163b5fefb15a4e0eef30a0433e074209809a8ad49d96cd5a96e4126d54163",
+      "zip_crc": 3280785901
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-10\\normal\\data.csv",
+      "bytes": 1544639,
+      "sha256": "5ac1df438b270f583008937b325276c00e9b93d63324207c493ff9917c93c62d",
+      "zip_crc": 4257410456
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-10\\test_normal\\data.csv",
+      "bytes": 1144193,
+      "sha256": "610d377e590f4e3b77c3cb3c3376900d1e9ae103ad06ee8ac0593bd14ce60623",
+      "zip_crc": 2466387116
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-2\\abnormal\\data.csv",
+      "bytes": 3487264,
+      "sha256": "e29b2bf61a271b295d150bdf342df72d4812ee88270fe3d169ec9d22553df9d8",
+      "zip_crc": 2298468421
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-2\\normal\\data.csv",
+      "bytes": 805773,
+      "sha256": "801f756664d1cbe2ddf810e9bde898da8e30170a98e8ea1f594cee0d120cdfdc",
+      "zip_crc": 3189458321
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-2\\test_normal\\data.csv",
+      "bytes": 1085761,
+      "sha256": "a40c83bcbeaba609196d4dd54ddc71de78cea4331f10819693c67dbfd84ef5e7",
+      "zip_crc": 976963466
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-3\\abnormal\\data.csv",
+      "bytes": 1581627,
+      "sha256": "9fe1985e04d9cf4965441122efab229f98939f97cb847958829dc954e253a8bb",
+      "zip_crc": 1019395752
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-3\\normal\\data.csv",
+      "bytes": 342072,
+      "sha256": "8f144a07de005850a141e735c07ed8ce660ee8b079d0feae814b444285be6dad",
+      "zip_crc": 50795139
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-3\\test_normal\\data.csv",
+      "bytes": 466869,
+      "sha256": "29c718b375e2942b3d6233bf0ef368758e09f36581157b37933e50a374972982",
+      "zip_crc": 3238828809
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-4\\abnormal\\data.csv",
+      "bytes": 4600929,
+      "sha256": "768528132109805148947199f05516aeff3a93652f908fd4a0a7162f7d10655e",
+      "zip_crc": 1891289566
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-4\\normal\\data.csv",
+      "bytes": 2097291,
+      "sha256": "3fc4d426773a93086628642cbc0abd0e85fcddb935987f18734d67801df25ca7",
+      "zip_crc": 586490127
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-4\\test_normal\\data.csv",
+      "bytes": 1161289,
+      "sha256": "572b06c49a924bc141e7ba6ed1156e8ccbbcb19e776b02d5d65efdb3450fc7fc",
+      "zip_crc": 1436948583
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-5\\abnormal\\data.csv",
+      "bytes": 6493988,
+      "sha256": "d71d90dc1f590010afc555d455ab17dd0bd42648636deb3be3a5a8415d75e043",
+      "zip_crc": 1358298574
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-5\\normal\\data.csv",
+      "bytes": 2468195,
+      "sha256": "1f4c3c58b3863f62ccd80ad0a4117d9983952cc9072fe9b593765ce63cd8fa81",
+      "zip_crc": 1275358845
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-5\\test_normal\\data.csv",
+      "bytes": 873501,
+      "sha256": "2899dc84ddad7498e577337d265a7924bace314fbdbf99441f07cc600e92bca8",
+      "zip_crc": 2446948118
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-6\\abnormal\\data.csv",
+      "bytes": 5172260,
+      "sha256": "7770a88a9506a3eb6cb9754830f52f8cc9797d456a925771aa8b158fed0c8f39",
+      "zip_crc": 80533833
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-6\\normal\\data.csv",
+      "bytes": 1087848,
+      "sha256": "3107c8359b42e2078bd6fe269dc4b2223cf3fc1c4cac97e1dfc2d3b912cc1e5b",
+      "zip_crc": 2167256563
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-6\\test_normal\\data.csv",
+      "bytes": 651020,
+      "sha256": "48192203c182a924cae87d5eb38b5d79eefb1e9bfc6c98aaee9f221c5da4b8ef",
+      "zip_crc": 3766946766
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-7\\abnormal\\data.csv",
+      "bytes": 839503,
+      "sha256": "b5e69acbdb41b5151c578d8fdd26dab0db556cb4104c12892819e564cd24da88",
+      "zip_crc": 4182566395
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-7\\normal\\data.csv",
+      "bytes": 1775994,
+      "sha256": "575bb81f6a4f9f8687293d42ed038e991f8bca779752b22afc54d889bf72f2ab",
+      "zip_crc": 3724630927
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-7\\test_normal\\data.csv",
+      "bytes": 1397692,
+      "sha256": "9a2c784ef3ca99db650c605b5725682fd39737648246d1d8b0b2a7f4a16f6745",
+      "zip_crc": 4137585723
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-8\\abnormal\\data.csv",
+      "bytes": 3453912,
+      "sha256": "06f6891d7bde63aae5bd39170da3eee0db80381c34f967e710400e6ef4c550be",
+      "zip_crc": 2595758747
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-8\\normal\\data.csv",
+      "bytes": 2356974,
+      "sha256": "9087aa5c134d70c9c4158f88329b64c3be94becd5a7c35624de9d5dd5b2824f8",
+      "zip_crc": 3516832405
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-8\\test_normal\\data.csv",
+      "bytes": 1164543,
+      "sha256": "bcf193f29ab6bd9a7c0183484786093a4af165fe7d3feffe319a6b42336c44cc",
+      "zip_crc": 1610338460
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-9\\abnormal\\data.csv",
+      "bytes": 6159904,
+      "sha256": "bae0cd0658203bb5cb3e9bcbb41b71264e04d034f49d64396af3c70186fb6087",
+      "zip_crc": 2945255690
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-9\\normal\\data.csv",
+      "bytes": 5234830,
+      "sha256": "927dfa6de677524b6957015bf63437fbb2228d4e681c7f59adfdf5378fe29f58",
+      "zip_crc": 1933937339
+    },
+    {
+      "path": "noniid-10-Client_Data\\Client-9\\test_normal\\data.csv",
+      "bytes": 547333,
+      "sha256": "e19ee81b49c778fe2f036558e2ea7c13d71ef6733eb3f7bd815ea452a4680b6b",
+      "zip_crc": 1972902175
+    }
+  ],
+  "zip_crc_checked": true
+}

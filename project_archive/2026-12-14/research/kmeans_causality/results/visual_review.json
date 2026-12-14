@@ -1,0 +1,52 @@
+{
+  "completed_utc": "2026-11-30T05:00:04.483470+00:00",
+  "method": "Assistant visually inspected all 17 rendered pages and all six exported PNG figures.",
+  "pdf_sha256": "6632179f302cf6c26000f48b84d0a8136ece51c730ce0d841af49622072360c2",
+  "pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "figures_reviewed": [
+    {
+      "name": "01_factorial_control.png",
+      "sha256": "301333706afa1eb3201e0a4360f0b5bf9e797c813ff823bdb1dc07a7ffd8ff1a"
+    },
+    {
+      "name": "02_k_and_covariance.png",
+      "sha256": "4a10ceb6fdf695d1e44eab31a4c7b71e0eeb17c04fa1335b5a2798dd912b3f03"
+    },
+    {
+      "name": "03_external_conditions.png",
+      "sha256": "a6e55e28bb58d62586bd3bd16bd70747b36680b1232503f7e6876ee1cb282af9"
+    },
+    {
+      "name": "04_operating_tradeoff.png",
+      "sha256": "4ec3547a2a5637e2de0aef79e31047e0370249c89904733e2b8dcdee54c46c27"
+    },
+    {
+      "name": "05_rotation_symmetry.png",
+      "sha256": "67ed1750ef0b3eca587566aaaa6a31c4f1c2d8d0451c17472bac444a39763046"
+    },
+    {
+      "name": "06_unimodal_geometry.png",
+      "sha256": "7aed98a91ed09cb298df1ce26683bf4251c3997ff06e9934cfc8610e0b390c08"
+    }
+  ],
+  "correction": "Reduced page3 illustration scale so its circle no longer intersects the title or caption; rebuilt PDF and rechecked the affected page.",
+  "result": "No clipping, text overlap or missing Korean glyphs in reviewed final output."
+}

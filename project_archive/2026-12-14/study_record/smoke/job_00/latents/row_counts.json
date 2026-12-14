@@ -1,0 +1,30 @@
+[
+  {
+    "client": 1,
+    "rows": {
+      "train": 476,
+      "radius": 134,
+      "calibration": 130,
+      "test_old": 115,
+      "test_new": 214,
+      "attack": 3324
+    },
+    "new_normal_overlap_removed": 1,
+    "new_normal_source_rows": 215,
+    "attack_exact_matches_training": 0
+  },
+  {
+    "client": 2,
+    "rows": {
+      "train": 296,
+      "radius": 98,
+      "calibration": 76,
+      "test_old": 71,
+      "test_new": 372,
+      "attack": 3197
+    },
+    "new_normal_overlap_removed": 5,
+    "new_normal_source_rows": 377,
+    "attack_exact_matches_training": 0
+  }
+]

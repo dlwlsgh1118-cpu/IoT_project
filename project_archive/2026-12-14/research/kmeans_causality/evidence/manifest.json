@@ -1,0 +1,527 @@
+{
+  "repository": "C:\\Users\\dlwls\\LocalProjects\\IoT_project2",
+  "ref": "origin/exp-non-iid",
+  "commit": "faef4d6f3ddf9f243199c7b825457002e62a3f51",
+  "files": [
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\DynLam_Run_0_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "133c62c8a29eb30e612dc9ea2815e91036c5c0ab24c45ba2ff6c8cecea87912d"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\DynLam_Run_0_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "dfe4be5ec376b5d14a1649a00743951304f74400c352ec70d1bda641309b23f9"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\DynLam_Run_0_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "3c8d92eb4c7923690c75c8898d6c7cdd742e4722ebf0c89c66dc48d7e896f7eb"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\DynLam_Run_1_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "236456152227d34bd5eeda415059a9d7ea12fa1609c8f55b14162ab2033725c5"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\DynLam_Run_1_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "f485f495a45bf9278fe46e31c91e5c407461bb0b6951e2a7b7872629bdd4308d"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\DynLam_Run_1_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "32699aae1b46898733ec00eb0339b87ca47f65846c683086c92a9b5750cc6972"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\DynLam_Run_2_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "6ec21344a77a678296860490e9085f61e16a37201f73875f41cf3733daa02ad2"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\DynLam_Run_2_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "c4624458990e09272d149aeaa38f0706ea9e7d80da2f02389bf63824da15cf04"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\DynLam_Run_2_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "255326b557a42bdba15cbca1197d1ec90beccf6b9cdf3980a80ebc8a03b4a46f"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\DynLam_Run_3_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "4e2985c1b0efca6168284b9ee163c73f211d545daeaa2e88faec069af500e63c"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\DynLam_Run_3_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "d37044e37ee3750f9cfab3204fec27a2bfdd88e42102667dcb5878e8d909fc6f"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\DynLam_Run_3_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "6628d34d5684b1aba174f4ea055404d72a1a35096d3f3361819084fe4fdf372a"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\DynLam_Run_4_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "fb8e99b66c9bedabae2bbc320a23ca0dbae2b06ebc83a3f285d97c9ef7ce6025"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\DynLam_Run_4_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "ee01c4bccccb84d97c738905a3ae3b3a3c834c49e40aa229f092ee8af8c9b949"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\DynLam_Run_4_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "1795b579dcb064fed89f251f37f28daea51dedb076533bba247ce3aa8a3e4c77"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/FT5_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\FT5_Run_0_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "4e7d23dc100e3aa9acbc1390643fedaed3405d3192adcd1f7dd484d4fc1bc3e8"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/FT5_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\FT5_Run_0_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "5a602fa0adc117e64fbbe6dbac86fcc47464f2b75239d4f03dfc2053c807b1e0"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/FT5_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\FT5_Run_0_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "e9132b25b50eb71224707dc6d31da454e582855981266aebed8a138ffb66e40b"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/FT5_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\FT5_Run_1_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "0a2aed6ed40052bb752196655d4255bc8caa01fbf699a73c2f77e7138a57de67"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/FT5_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\FT5_Run_1_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "ad34f83760f3633f71f58aac4d7d8dc34d8483024bad7068e540e1da582a5152"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/FT5_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\FT5_Run_1_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "5adddad267b0edb77b00e121609a567c500a1a9ded0aaf9e4eae58d2f4041973"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/FT5_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\FT5_Run_2_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "4ab91d3a7b4a09a41544d826506540b3597b7bb28c1490b46a75cdd419ab9039"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/FT5_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\FT5_Run_2_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "6f5ae5f5dca4d9a4bb733901705c021c356911e49cc1aea26916baa45a983a69"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/FT5_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\FT5_Run_2_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "d9de9d16dbc1d688e917b6160dd62128838ca65c207a2f921a25bb8d448633df"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/FT5_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\FT5_Run_3_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "531608f0e17ea052c0df51995d83b4d1a713cfa33445ce0dd2de046f20044cf9"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/FT5_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\FT5_Run_3_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "2baaddabfda200056acbfbab93a0fa95c01378d2d11f4fc177f7413b6f619da7"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/FT5_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\FT5_Run_3_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "502829fe95bfe0b7917f3d4df02872a5e247bf4b8e688aadf8e1cdc0996d0866"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/FT5_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\FT5_Run_4_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "c1295699c7cc0e5594c72930cf4863d3fba47c8a60c3ed74a9561b8ef6b917fc"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/FT5_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\FT5_Run_4_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "04267066b53fcf8342e99a5a20cc590c56ceb7a811819299d735b04b9ac2a5de"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/FT5_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\FT5_Run_4_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "73abece96ed0fe0fcf1e66c7c50726a7584aa5ec2b6cb3125949a71c6f4b1950"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_autoencoder_avg_results.json",
+      "export": "runs\\Baseline_Run_0_FL-IoT_0.5_autoencoder_avg_results.json",
+      "sha256": "0deab5d412b38fcab34c43e7ad980cd9845bf285975d6c0e6fe6b495fe303b93"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_autoencoder_fedprox_results.json",
+      "export": "runs\\Baseline_Run_0_FL-IoT_0.5_autoencoder_fedprox_results.json",
+      "sha256": "a9125e4f5578c654449476fd8d67f22c88770d8f3ff43f40bbbc371ad74460e2"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_autoencoder_mse_avg_results.json",
+      "export": "runs\\Baseline_Run_0_FL-IoT_0.5_autoencoder_mse_avg_results.json",
+      "sha256": "b482f2c367f41504fd52caf4f418dffd5143147449664c84c7ba00072417331a"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\Baseline_Run_0_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "59b3f2e4d82150b6fe1001661793066c3d189028c55f878221bd9f5b398a1951"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\Baseline_Run_0_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "dac66627f7935aea77f38115c5a9cd4c01c5ee648a762a34972be41d12525574"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\Baseline_Run_0_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "4afc420fbf08271dfd04882f2635bf437625e51dbd43446d0fd5a00a3a765898"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_autoencoder_avg_results.json",
+      "export": "runs\\Baseline_Run_1_FL-IoT_0.5_autoencoder_avg_results.json",
+      "sha256": "3c71438dc0fee57446beb6ad7b81277511e37f4cce79f157a223c6a3a48a5afe"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_autoencoder_fedprox_results.json",
+      "export": "runs\\Baseline_Run_1_FL-IoT_0.5_autoencoder_fedprox_results.json",
+      "sha256": "026f3bcdb4a138f25eb8488be7438d7a0c555e791b86a34424d8eb726959cf92"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_autoencoder_mse_avg_results.json",
+      "export": "runs\\Baseline_Run_1_FL-IoT_0.5_autoencoder_mse_avg_results.json",
+      "sha256": "f6b498c280c1f0ab615ef4858f95e807518033dd63cb319137b4a756b6c18130"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\Baseline_Run_1_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "fe7cf284e0450fa01955f5438b45c79dd828ea5204c47e238a6903fc458fb197"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\Baseline_Run_1_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "89f5eb5b96616b1d1c1cffdc95a54ea1592ec14c30861ed25a65d8633c42bf62"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\Baseline_Run_1_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "662cce3539a610f22c6dba0d05f7e196842ca5a9d6cf86f8bd977669c3599f88"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_autoencoder_avg_results.json",
+      "export": "runs\\Baseline_Run_2_FL-IoT_0.5_autoencoder_avg_results.json",
+      "sha256": "80f00f3e64b1e3c90355a847d88178c2daf7e3d0a2fc8b75632e5cca1fd7035d"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_autoencoder_fedprox_results.json",
+      "export": "runs\\Baseline_Run_2_FL-IoT_0.5_autoencoder_fedprox_results.json",
+      "sha256": "5a773844de782c7ebb63ff515bae5f277503cc70e029f03d39db16895fb6b359"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_autoencoder_mse_avg_results.json",
+      "export": "runs\\Baseline_Run_2_FL-IoT_0.5_autoencoder_mse_avg_results.json",
+      "sha256": "49f904303481b5f0682a5ee990295faaa83c833dda217570f014b1d7b0916496"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\Baseline_Run_2_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "5e7a878a08341327604dcac13fa174305fcf3880a76d237ec0ee901df3aee076"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\Baseline_Run_2_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "a621b035980b1fbdfb587ad615b6da800b018bd912da22e80e0fda874b3cba75"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\Baseline_Run_2_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "8f3e78fc668791a410753ea842d677a14a44348aa7224ef75307d84051514488"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_autoencoder_avg_results.json",
+      "export": "runs\\Baseline_Run_3_FL-IoT_0.5_autoencoder_avg_results.json",
+      "sha256": "62bf176c9c49f804b272cab405480eab16bea49ee2f4d46bca8ba77ce40e0ef6"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_autoencoder_fedprox_results.json",
+      "export": "runs\\Baseline_Run_3_FL-IoT_0.5_autoencoder_fedprox_results.json",
+      "sha256": "11551bc894aa4bbebe41d149d247b680212deecedd5adc2de223c20cc7ae75f3"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_autoencoder_mse_avg_results.json",
+      "export": "runs\\Baseline_Run_3_FL-IoT_0.5_autoencoder_mse_avg_results.json",
+      "sha256": "8d64730c49041e9b74f2f2f0fb1fdf90965095f1b26f433cc1be8f623c8bf3bf"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\Baseline_Run_3_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "0305cd3fb730c53ddcf641240d171445763f55efcfc9eb0b335cbdab74d3d455"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\Baseline_Run_3_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "7a949e29352297087bf827a202ebcd39eca693d232e5632ac2d7b4b5489c86c4"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\Baseline_Run_3_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "6c7869d597c4fec6053fe98feb80e99e95035626dfae63583f99e8cc64079dbd"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_autoencoder_avg_results.json",
+      "export": "runs\\Baseline_Run_4_FL-IoT_0.5_autoencoder_avg_results.json",
+      "sha256": "8d8d27b089d312d32790fb0b0b9a9cf2e189bffa86d8be35480c7c285ef9b208"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_autoencoder_fedprox_results.json",
+      "export": "runs\\Baseline_Run_4_FL-IoT_0.5_autoencoder_fedprox_results.json",
+      "sha256": "094b38e4a930f7f781b2753e29d8346507c8694d2dc2000fb4ce4e25b31b27f9"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_autoencoder_mse_avg_results.json",
+      "export": "runs\\Baseline_Run_4_FL-IoT_0.5_autoencoder_mse_avg_results.json",
+      "sha256": "191dab0cf363f84bdf44d6f8400342db136764379248d3a5f60e97ad29fe653d"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\Baseline_Run_4_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "c8a410197a44dd53f98d9a5d957b06a879e56f43ef1d9a4edd46d3e77ad62729"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\Baseline_Run_4_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "73165bcdfa871aabaad632ecf049b410a584634f8a43baf84dd4095b336573e7"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\Baseline_Run_4_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "2b33834497b4e992e7bdfce8b22faa011eaf59912e94d2efb897562dc34ec184"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\KMEANS3_DynLam_Run_0_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "80d57c8a7e19197c32aa01c2a9282fc324ceed52b769af51986e744fca5f2196"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\KMEANS3_DynLam_Run_0_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "557fce7861e3829c244f1043e431c1107a14421cd89cb3e1b03598e61947d662"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\KMEANS3_DynLam_Run_0_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "a4e6058f15548bf69b7db099a3c434f2179c510c80bd85059fd84c7f6936a00c"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\KMEANS3_DynLam_Run_1_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "9d2883a7e9d79002906b0bc0d5be31333d516303c8e4ed795092e0234f563b7a"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\KMEANS3_DynLam_Run_1_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "742a05ab66588c2ac709b01445d1b13f1932e65fe8943900b13c9f953a543c16"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\KMEANS3_DynLam_Run_1_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "2788ef4ad84272da481da34a366a7078235dcdccf1473ed90b3e327367cd24a4"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\KMEANS3_DynLam_Run_2_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "27dff61c69d48c14c3c070d36bf7466454defe34d41df2d0a6c91fa4b0366628"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\KMEANS3_DynLam_Run_2_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "16679f51cce012c2493e6292a7def2564ddc862a2612bfea1508a4ae4e727601"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\KMEANS3_DynLam_Run_2_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "8df8e5982987b27f323fe59b22f218e0389b7f00984b1dfb904d9852c20dec41"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\KMEANS3_DynLam_Run_3_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "c13a84ee5075de6d54e614a1384dd1fad2e5bfa840201d3fffbec787f6b5d878"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\KMEANS3_DynLam_Run_3_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "3686549e73b2665e719c2e5ac8d31ed0e0ba2abefd15357e8d52e698beb7cbef"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\KMEANS3_DynLam_Run_3_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "89e53130de9b01dd0b03d4f31da64788b82b6bff41759a18f558d18096849fd4"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\KMEANS3_DynLam_Run_4_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "891f77523828e18ce9c433f0e5c6980da09c3d8c27964dc7c220e9f5506bcf3c"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\KMEANS3_DynLam_Run_4_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "b0ea992514bd685ab3b4e9c307e83cb3aa497ad381eddffef664fb1a38698474"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_DynLam_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\KMEANS3_DynLam_Run_4_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "d31dbf26e11a66d519f0520e19d2f8d204153f3b010efad0be268ccc269c9f75"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\KMEANS3_Run_0_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "91f36a13ebf59a0ba1cebd425632992a9ad9ad502ba031eddeabd448a99e420e"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\KMEANS3_Run_0_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "15a0683b55ec140f9fbcf1738cb687acd413f6753ca1a86f7b8ee366c2e3a95b"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_0/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\KMEANS3_Run_0_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "e0dc5463f8c84dc2b48eff3caf071d779aa1373b4d43a48094f6a4e1dbe067c2"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\KMEANS3_Run_1_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "e85004ed24b677046707f83efcd96d48415e8a58c531e3f0e3d5ac86e80ebd3e"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\KMEANS3_Run_1_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "2ea1a43febda7344cfeca88ee4eab9129761b97c14d931aaf1382a2e014d4430"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_1/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\KMEANS3_Run_1_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "7432437c2020e2cc8d13f074db29f17feb30f4d1d26f4a8503197e4aafb3ee82"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\KMEANS3_Run_2_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "4d987896322cb481b81e84fad4586642b09989502db4553f909d9cd9ad997e2d"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\KMEANS3_Run_2_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "94d6c54f7ca16ffafe4d9d48332e6a597422fde99ec6eb4a46148928bb13512a"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_2/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\KMEANS3_Run_2_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "283cca3c7ce987d71dbae69e730ac8c46101b9d372067d3ddc61b096790a80a1"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\KMEANS3_Run_3_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "de9a000aabb44c5a8969fbdc74397ebe467064edfe594941ab6957b22d0a370a"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\KMEANS3_Run_3_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "47eb90184ec97de93d320c06c3155dbe182e085ebb2136263e4abc74d8408263"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_3/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\KMEANS3_Run_3_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "044a615f890fef649d03a93c4194068a007610162679e775d61166defd43c9f6"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_hybrid_avg_results.json",
+      "export": "runs\\KMEANS3_Run_4_FL-IoT_0.5_hybrid_avg_results.json",
+      "sha256": "8677d39090940228ff84eacad4a8550f3e11de062815500141e24dc887dec2cf"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_hybrid_fedprox_results.json",
+      "export": "runs\\KMEANS3_Run_4_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "sha256": "1c07ad34f57a0ae83fe6a91882dd6c06a0f14248f1e96bce6a8a82faf4ef6d2d"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Results/Update/10/KMEANS3_IID-Update_Exp6_scale_100epoch_50client_20rounds_lr1e-05_lamda10_ratio50.0_dataseed1234/Run_4/AUC/FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "export": "runs\\KMEANS3_Run_4_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "sha256": "b77f78dde2bbe12f06e222c6b03bbe2d785f846c0ce644b7c0eb78249b0d57c3"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Summarized/1_overall_summary.csv",
+      "export": "branch\\FedMSE\\Checkpoint\\Summarized\\1_overall_summary.csv",
+      "sha256": "d552aec2cbced9493f2c891ff2e0fc895606f9370441fbf4d65b48080a666355"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Summarized/2_client_final_auc_summary.csv",
+      "export": "branch\\FedMSE\\Checkpoint\\Summarized\\2_client_final_auc_summary.csv",
+      "sha256": "13203f15de53fb34d1812990f2364d1b5c8750a82f9640e99acd123214397bed"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Summarized/3_client_best_auc_summary.csv",
+      "export": "branch\\FedMSE\\Checkpoint\\Summarized\\3_client_best_auc_summary.csv",
+      "sha256": "886c25e079f46ac0c2cde6b3a250dc21d35a12fcbfd955584fb75b3ae9434269"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Summarized/summary_report.md",
+      "export": "branch\\FedMSE\\Checkpoint\\Summarized\\summary_report.md",
+      "sha256": "e9472b22128d88260b1d5674c0bd1abc9e0047519a2f31ec6a304f679f501482"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Summarized_ignore_transition/1_overall_summary.csv",
+      "export": "branch\\FedMSE\\Checkpoint\\Summarized_ignore_transition\\1_overall_summary.csv",
+      "sha256": "054b77d7e5007ec5a90682d2ead8d601a8c94f5b934dfccc975884fd21a1676b"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Summarized_ignore_transition/2_client_final_auc_summary.csv",
+      "export": "branch\\FedMSE\\Checkpoint\\Summarized_ignore_transition\\2_client_final_auc_summary.csv",
+      "sha256": "13203f15de53fb34d1812990f2364d1b5c8750a82f9640e99acd123214397bed"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Summarized_ignore_transition/3_client_best_auc_summary.csv",
+      "export": "branch\\FedMSE\\Checkpoint\\Summarized_ignore_transition\\3_client_best_auc_summary.csv",
+      "sha256": "5bd5bee302d2bdaea85ea67c1aae6f01fbfaca10b147278e5ee81e3a32713e06"
+    },
+    {
+      "path": "FedMSE/Checkpoint/Summarized_ignore_transition/summary_report.md",
+      "export": "branch\\FedMSE\\Checkpoint\\Summarized_ignore_transition\\summary_report.md",
+      "sha256": "f487d858373b3ba00bd3c26b3918ee36fe5b0126cf3b6e459c31d3991af42a29"
+    },
+    {
+      "path": "FedMSE/Checkpoint/summarize_results_ignore_transition.py",
+      "export": "branch\\FedMSE\\Checkpoint\\summarize_results_ignore_transition.py",
+      "sha256": "d1039dd47e305de35f2eb4daa20bc7ab5cdcbceb3359a74591ec8e13fc6b1cf3"
+    },
+    {
+      "path": "FedMSE/src/Configuration/scen2-nba-iot-10clients.json",
+      "export": "branch\\FedMSE\\src\\Configuration\\scen2-nba-iot-10clients.json",
+      "sha256": "da2d93094fa2ec25020f247a1ac5bed5184a3b2e2fe7a6350de2b5293d4904bc"
+    },
+    {
+      "path": "FedMSE/src/Evaluator/evaluator.py",
+      "export": "branch\\FedMSE\\src\\Evaluator\\evaluator.py",
+      "sha256": "2ab40463859cf260ecd1d19064b2d2043624e943df129a942543bb2d2fd432cb"
+    },
+    {
+      "path": "FedMSE/src/Model/Centroid.py",
+      "export": "branch\\FedMSE\\src\\Model\\Centroid.py",
+      "sha256": "a0ce5f6a7fce8eade20f8919b5264d1c613148f5c3b6a070af19b9e5d88c26fd"
+    },
+    {
+      "path": "FedMSE/src/Model/Shrink_Autoencoder.py",
+      "export": "branch\\FedMSE\\src\\Model\\Shrink_Autoencoder.py",
+      "sha256": "af2a00dc5bb0c351e881ba76579dcd6979cb89c5536a46019b7ebd45dab4db4f"
+    },
+    {
+      "path": "FedMSE/src/main.py",
+      "export": "branch\\FedMSE\\src\\main.py",
+      "sha256": "e17188bac30ddf965fb088ffda095264910e03e08c9709d2fb3f7a1e6dd82352"
+    }
+  ]
+}

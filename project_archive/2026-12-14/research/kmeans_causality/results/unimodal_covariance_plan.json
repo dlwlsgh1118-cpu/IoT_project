@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-11-30T03:00:14.468712+00:00",
+  "correlations": [
+    0.0,
+    0.9,
+    0.99
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "train": 2000,
+  "test_normal": 3000,
+  "test_attack": 3000,
+  "normal": "Exactly one zero-mean Gaussian, covariance [[1,rho],[rho,1]]. Marginal variances fixed.",
+  "attack": "Same Gaussian at minor-direction unit vector, isotropic sd=.08; fixed across covariance interventions.",
+  "heads": "std K1/K3 and raw full-covariance alpha.1 K1/K3; no radius correction",
+  "sources": {
+    "unimodal_covariance_control.py": "e090715f8c3b95bb401389f2ddc8a1acf3a3bbf5fce61e248cbf1443791f6f8e",
+    "covariance_prototype.py": "826b597f7b45bce38b3f93397821acb726b1389a7fb8696b3ce08ebe38c453fb",
+    "analyze.py": "330cfde0a44e6353c4a56825e12db495a91a4b16c06393d00208fd2fc06511ce"
+  },
+  "status": "Exploratory synthetic mechanism control after real covariance results. Not measured N-BaIoT performance."
+}

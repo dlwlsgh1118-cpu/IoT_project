@@ -1,0 +1,202 @@
+{
+  "input": "C:\\Users\\dlwls\\OneDrive\\\ubb38\uc11c\\ChatGPT\\IOT\ud504\ub85c\uc81d\ud2b82\\research\\kmeans_causality\\results\\synthetic_frozen_demo.npz",
+  "input_sha256": "f0c9bf2a7f76cf95f415b7a6cc655ac734d6c90f3d0df5636d0b7fcbffb47f9f",
+  "backend": "numpy",
+  "backend_version": "2.3.5",
+  "notice": "No encoder training; no test-label-based K or checkpoint selection. Results for all K are exploratory.",
+  "row_counts": {
+    "train_normal": 600,
+    "calibration_normal": 500,
+    "test_normal": 1200,
+    "test_attack": 1200
+  },
+  "results": [
+    {
+      "k": 1,
+      "standardize": false,
+      "auc": 0.005288888888888888,
+      "threshold_95pct_normal_calibration": 1.5329397245149412,
+      "test_fpr": 0.05583333333333333,
+      "test_tpr": 0.0,
+      "train_explained_distortion_ratio": 0.0,
+      "cluster_counts": [
+        600
+      ]
+    },
+    {
+      "k": 2,
+      "standardize": false,
+      "auc": 0.9806562499999999,
+      "threshold_95pct_normal_calibration": 0.7089701884763541,
+      "test_fpr": 0.04833333333333333,
+      "test_tpr": 0.9125,
+      "train_explained_distortion_ratio": 0.8522392457800292,
+      "cluster_counts": [
+        322,
+        278
+      ]
+    },
+    {
+      "k": 3,
+      "standardize": false,
+      "auc": 0.9773284722222222,
+      "threshold_95pct_normal_calibration": 0.6589707199686821,
+      "test_fpr": 0.06916666666666667,
+      "test_tpr": 0.925,
+      "train_explained_distortion_ratio": 0.8796915485288322,
+      "cluster_counts": [
+        139,
+        278,
+        183
+      ]
+    },
+    {
+      "k": 4,
+      "standardize": false,
+      "auc": 0.9556319444444443,
+      "threshold_95pct_normal_calibration": 0.590023402391717,
+      "test_fpr": 0.07,
+      "test_tpr": 0.845,
+      "train_explained_distortion_ratio": 0.90317532688347,
+      "cluster_counts": [
+        156,
+        139,
+        122,
+        183
+      ]
+    },
+    {
+      "k": 6,
+      "standardize": false,
+      "auc": 0.9721333333333333,
+      "threshold_95pct_normal_calibration": 0.4984887645067414,
+      "test_fpr": 0.059166666666666666,
+      "test_tpr": 0.8783333333333333,
+      "train_explained_distortion_ratio": 0.9345042419718561,
+      "cluster_counts": [
+        92,
+        131,
+        84,
+        96,
+        95,
+        102
+      ]
+    },
+    {
+      "k": 8,
+      "standardize": false,
+      "auc": 0.9453694444444443,
+      "threshold_95pct_normal_calibration": 0.45262364221608825,
+      "test_fpr": 0.051666666666666666,
+      "test_tpr": 0.7466666666666667,
+      "train_explained_distortion_ratio": 0.94855344801792,
+      "cluster_counts": [
+        46,
+        107,
+        75,
+        77,
+        81,
+        76,
+        76,
+        62
+      ]
+    },
+    {
+      "k": 1,
+      "standardize": true,
+      "auc": 0.07825833333333333,
+      "threshold_95pct_normal_calibration": 2.2820597285799504,
+      "test_fpr": 0.04083333333333333,
+      "test_tpr": 0.0,
+      "train_explained_distortion_ratio": 2.220446049250313e-16,
+      "cluster_counts": [
+        600
+      ]
+    },
+    {
+      "k": 2,
+      "standardize": true,
+      "auc": 0.6449680555555555,
+      "threshold_95pct_normal_calibration": 1.9957244368834344,
+      "test_fpr": 0.045,
+      "test_tpr": 0.004166666666666667,
+      "train_explained_distortion_ratio": 0.4603750089712072,
+      "cluster_counts": [
+        322,
+        278
+      ]
+    },
+    {
+      "k": 3,
+      "standardize": true,
+      "auc": 0.7140125,
+      "threshold_95pct_normal_calibration": 1.6335341903910632,
+      "test_fpr": 0.06166666666666667,
+      "test_tpr": 0.0008333333333333334,
+      "train_explained_distortion_ratio": 0.6444981204800928,
+      "cluster_counts": [
+        140,
+        263,
+        197
+      ]
+    },
+    {
+      "k": 4,
+      "standardize": true,
+      "auc": 0.8840111111111111,
+      "threshold_95pct_normal_calibration": 1.2023849673410345,
+      "test_fpr": 0.0475,
+      "test_tpr": 0.019166666666666665,
+      "train_explained_distortion_ratio": 0.7837722924652063,
+      "cluster_counts": [
+        148,
+        130,
+        160,
+        162
+      ]
+    },
+    {
+      "k": 6,
+      "standardize": true,
+      "auc": 0.9434993055555556,
+      "threshold_95pct_normal_calibration": 0.8557710537573842,
+      "test_fpr": 0.05583333333333333,
+      "test_tpr": 0.6791666666666667,
+      "train_explained_distortion_ratio": 0.8672221447753602,
+      "cluster_counts": [
+        75,
+        102,
+        82,
+        107,
+        96,
+        138
+      ]
+    },
+    {
+      "k": 8,
+      "standardize": true,
+      "auc": 0.9544256944444446,
+      "threshold_95pct_normal_calibration": 0.7046081700808138,
+      "test_fpr": 0.07666666666666666,
+      "test_tpr": 0.9175,
+      "train_explained_distortion_ratio": 0.9000176678477745,
+      "cluster_counts": [
+        84,
+        107,
+        96,
+        27,
+        80,
+        108,
+        23,
+        75
+      ]
+    }
+  ],
+  "effects": {
+    "K_effect_raw": 0.9720395833333333,
+    "K_effect_standardized": 0.6357541666666667,
+    "scaling_effect_at_K1": -0.07296944444444445,
+    "branch_total_change": 0.8990701388888889,
+    "interaction": 0.33628541666666656
+  }
+}

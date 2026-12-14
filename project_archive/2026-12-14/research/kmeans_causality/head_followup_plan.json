@@ -1,0 +1,13 @@
+{
+  "frozen_date": "2026-11-30 Asia/Seoul",
+  "purpose": "Test reference capacity, initialization, and the geometric mechanism after freezing encoders. These are secondary exploratory analyses, never grounds for selecting a test winner.",
+  "eligible_jobs": ["job_00", "job_01", "job_02", "job_09", "job_10", "job_11"],
+  "reference_capacity": [32, 64, 128, 256, "full"],
+  "k": [1, 3, 8],
+  "standardization": [false, true],
+  "reference_sampling_seeds": [112, 223, 334],
+  "initialization_check": {"k": 3, "seeds": [42, 43, 44, 45, 46], "n_init": 10},
+  "mechanism": "For each fixed metric measure total=within+between on train normals and the exact test squared-score margin change: normal distance reduction minus attack distance reduction. This is not an AUC guarantee.",
+  "no_test_selection": true,
+  "secondary_stop_rule": "Stop at a saved client boundary when the remaining user-authorized time is needed for validation and delivery. Preserve all completed results."
+}

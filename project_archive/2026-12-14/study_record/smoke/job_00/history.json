@@ -1,0 +1,17 @@
+[
+  {
+    "round": 1,
+    "selected": [
+      2
+    ],
+    "local_epochs": [
+      2
+    ],
+    "normal_validation_loss": 12003604483.13304,
+    "seconds": 0.5323463999957312,
+    "weights_sha256": "97d6e9d0cd1404ef4a56ec9508eb58cbc90850e53204d0540fcd72b9664aa62d",
+    "mse_weights": [
+      1.0
+    ]
+  }
+]

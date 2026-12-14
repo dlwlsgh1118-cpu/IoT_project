@@ -1,0 +1,516 @@
+{
+  "completed": 21,
+  "records": 3780,
+  "groups": [
+    {
+      "domain": "noniid-10-Client_Data",
+      "semantics": "serial",
+      "kind": "norm",
+      "shrink_lambda": 10.0,
+      "K_effect_raw": {
+        "n": 9,
+        "mean": 0.0061497803250810425,
+        "sd": 0.002655318775360151,
+        "min": 0.0032797007342900697,
+        "max": 0.010792727170746752,
+        "positive": 9,
+        "negative": 0
+      },
+      "K_effect_std": {
+        "n": 9,
+        "mean": 0.005621100508975697,
+        "sd": 0.0022636064486977626,
+        "min": 0.003407846504611789,
+        "max": 0.008963767888963914,
+        "positive": 9,
+        "negative": 0
+      },
+      "branch_total_contrast": {
+        "n": 9,
+        "mean": 0.00545495443221163,
+        "sd": 0.0019743695527699194,
+        "min": 0.0032582717467749545,
+        "max": 0.008186044383448943,
+        "positive": 9,
+        "negative": 0
+      }
+    },
+    {
+      "domain": "noniid-10-Client_Data",
+      "semantics": "parallel",
+      "kind": "norm",
+      "shrink_lambda": 10.0,
+      "K_effect_raw": {
+        "n": 9,
+        "mean": 0.006044072592522241,
+        "sd": 0.00340433158515082,
+        "min": 0.0027427422725692097,
+        "max": 0.011922086829019407,
+        "positive": 9,
+        "negative": 0
+      },
+      "K_effect_std": {
+        "n": 9,
+        "mean": 0.006199579149900868,
+        "sd": 0.0035087119520370498,
+        "min": 0.0027082705500351967,
+        "max": 0.012916750524734066,
+        "positive": 9,
+        "negative": 0
+      },
+      "branch_total_contrast": {
+        "n": 9,
+        "mean": 0.0064983224100424695,
+        "sd": 0.0038444169136311788,
+        "min": 0.0024575967735491755,
+        "max": 0.013931138279693167,
+        "positive": 9,
+        "negative": 0
+      }
+    },
+    {
+      "domain": "IID-10-Client_Data",
+      "semantics": "parallel",
+      "kind": "norm",
+      "shrink_lambda": 10.0,
+      "K_effect_raw": {
+        "n": 3,
+        "mean": -0.0005287520673509238,
+        "sd": 0.0014948317036696205,
+        "min": -0.0022514604432659624,
+        "max": 0.0004260296912693695,
+        "positive": 2,
+        "negative": 1
+      },
+      "K_effect_std": {
+        "n": 3,
+        "mean": 0.0001343260693841275,
+        "sd": 8.851269632362701e-05,
+        "min": 3.6367349376953406e-05,
+        "max": 0.00020855546486087118,
+        "positive": 3,
+        "negative": 0
+      },
+      "branch_total_contrast": {
+        "n": 3,
+        "mean": -0.0004787825606511846,
+        "sd": 0.0008930609337966902,
+        "min": -0.001501283881781501,
+        "max": 0.00014833922525969712,
+        "positive": 1,
+        "negative": 2
+      }
+    }
+  ]
+}
+[
+  {
+    "mode": "raw_standard",
+    "shrink_lambda": 0.0,
+    "K_effect_raw": 0.028049100313084756,
+    "K_effect_std": 0.05137327333362751
+  },
+  {
+    "mode": "raw_standard",
+    "shrink_lambda": 1.0,
+    "K_effect_raw": 0.004790502907193221,
+    "K_effect_std": 0.004200535778075221
+  },
+  {
+    "mode": "raw_standard",
+    "shrink_lambda": 10.0,
+    "K_effect_raw": 1.597471970116171e-05,
+    "K_effect_std": 3.582879642908635e-05
+  },
+  {
+    "mode": "signed_log_standard",
+    "shrink_lambda": 0.0,
+    "K_effect_raw": 0.005963059527704632,
+    "K_effect_std": 0.0074133521981359545
+  },
+  {
+    "mode": "signed_log_standard",
+    "shrink_lambda": 1.0,
+    "K_effect_raw": -0.005199138676038643,
+    "K_effect_std": -0.0016571942523628813
+  },
+  {
+    "mode": "signed_log_standard",
+    "shrink_lambda": 10.0,
+    "K_effect_raw": 0.005890411136391808,
+    "K_effect_std": 0.004590544535971445
+  }
+]
+{
+  "capacity_records": 4536,
+  "mechanism_records": 120,
+  "whitening_records": 2520
+}
+{
+  "completed_models_checked": 21,
+  "jobs": [
+    "job_00",
+    "job_01",
+    "job_02",
+    "job_03",
+    "job_04",
+    "job_05",
+    "job_06",
+    "job_07",
+    "job_08",
+    "job_09",
+    "job_10",
+    "job_11",
+    "job_12",
+    "job_13",
+    "job_14",
+    "job_15",
+    "job_16",
+    "job_17",
+    "job_18",
+    "job_19",
+    "job_20"
+  ],
+  "data_files_sha256_checked": 60,
+  "max_independent_numpy_encoder_error": 3.0547380447387695e-07,
+  "max_sorted_vs_brute_force_auc_error": 3.3306690738754696e-16,
+  "uniform_scale_and_translation_invariance": true,
+  "source_frozen_hash_matches": true
+}
+{"path": "C:\\Users\\dlwls\\OneDrive\\문서\\ChatGPT\\IOT프로젝트2\\output\\pdf\\FedMSE_KMeans_Causality_Research_20261130.pdf", "pages": 16, "chars": 15957}
+{"state": "awaiting_visual_review", "pdf": "C:\\Users\\dlwls\\OneDrive\\문서\\ChatGPT\\IOT프로젝트2\\output\\pdf\\FedMSE_KMeans_Causality_Research_20261130.pdf", "package": "C:\\Users\\dlwls\\OneDrive\\문서\\ChatGPT\\IOT프로젝트2\\output\\FedMSE_KMeans_Causality_Research_Package_20261130.zip"}
+{
+  "completed": 33,
+  "records": 5940,
+  "groups": [
+    {
+      "domain": "noniid-10-Client_Data",
+      "semantics": "serial",
+      "kind": "norm",
+      "shrink_lambda": 10.0,
+      "K_effect_raw": {
+        "n": 9,
+        "mean": 0.0061497803250810425,
+        "sd": 0.002655318775360151,
+        "min": 0.0032797007342900697,
+        "max": 0.010792727170746752,
+        "positive": 9,
+        "negative": 0
+      },
+      "K_effect_std": {
+        "n": 9,
+        "mean": 0.005621100508975697,
+        "sd": 0.0022636064486977626,
+        "min": 0.003407846504611789,
+        "max": 0.008963767888963914,
+        "positive": 9,
+        "negative": 0
+      },
+      "branch_total_contrast": {
+        "n": 9,
+        "mean": 0.00545495443221163,
+        "sd": 0.0019743695527699194,
+        "min": 0.0032582717467749545,
+        "max": 0.008186044383448943,
+        "positive": 9,
+        "negative": 0
+      }
+    },
+    {
+      "domain": "noniid-10-Client_Data",
+      "semantics": "parallel",
+      "kind": "norm",
+      "shrink_lambda": 10.0,
+      "K_effect_raw": {
+        "n": 9,
+        "mean": 0.006044072592522241,
+        "sd": 0.00340433158515082,
+        "min": 0.0027427422725692097,
+        "max": 0.011922086829019407,
+        "positive": 9,
+        "negative": 0
+      },
+      "K_effect_std": {
+        "n": 9,
+        "mean": 0.006199579149900868,
+        "sd": 0.0035087119520370498,
+        "min": 0.0027082705500351967,
+        "max": 0.012916750524734066,
+        "positive": 9,
+        "negative": 0
+      },
+      "branch_total_contrast": {
+        "n": 9,
+        "mean": 0.0064983224100424695,
+        "sd": 0.0038444169136311788,
+        "min": 0.0024575967735491755,
+        "max": 0.013931138279693167,
+        "positive": 9,
+        "negative": 0
+      }
+    },
+    {
+      "domain": "IID-10-Client_Data",
+      "semantics": "parallel",
+      "kind": "norm",
+      "shrink_lambda": 10.0,
+      "K_effect_raw": {
+        "n": 3,
+        "mean": -0.0005287520673509238,
+        "sd": 0.0014948317036696205,
+        "min": -0.0022514604432659624,
+        "max": 0.0004260296912693695,
+        "positive": 2,
+        "negative": 1
+      },
+      "K_effect_std": {
+        "n": 3,
+        "mean": 0.0001343260693841275,
+        "sd": 8.851269632362701e-05,
+        "min": 3.6367349376953406e-05,
+        "max": 0.00020855546486087118,
+        "positive": 3,
+        "negative": 0
+      },
+      "branch_total_contrast": {
+        "n": 3,
+        "mean": -0.0004787825606511846,
+        "sd": 0.0008930609337966902,
+        "min": -0.001501283881781501,
+        "max": 0.00014833922525969712,
+        "positive": 1,
+        "negative": 2
+      }
+    },
+    {
+      "domain": "noniid-10-Client_Data",
+      "semantics": "parallel",
+      "kind": "squared",
+      "shrink_lambda": 10.0,
+      "K_effect_raw": {
+        "n": 3,
+        "mean": 0.00465760571775875,
+        "sd": 0.0006495657328179953,
+        "min": 0.004045791296407586,
+        "max": 0.005339276120646441,
+        "positive": 3,
+        "negative": 0
+      },
+      "K_effect_std": {
+        "n": 3,
+        "mean": 0.003961091752450703,
+        "sd": 0.0009254587853056332,
+        "min": 0.0030908388223650496,
+        "max": 0.004933311171792298,
+        "positive": 3,
+        "negative": 0
+      },
+      "branch_total_contrast": {
+        "n": 3,
+        "mean": 0.002745494415003935,
+        "sd": 0.0008638267618678575,
+        "min": 0.0017493125192986625,
+        "max": 0.00328732204678317,
+        "positive": 3,
+        "negative": 0
+      }
+    },
+    {
+      "domain": "noniid-10-Client_Data",
+      "semantics": "parallel",
+      "kind": "norm",
+      "shrink_lambda": 0.0,
+      "K_effect_raw": {
+        "n": 3,
+        "mean": 0.005136821815743042,
+        "sd": 0.0009288916097666319,
+        "min": 0.004077397630617541,
+        "max": 0.005811637042914319,
+        "positive": 3,
+        "negative": 0
+      },
+      "K_effect_std": {
+        "n": 3,
+        "mean": 0.0039594397210322985,
+        "sd": 0.00030072051682067163,
+        "min": 0.003779978517941207,
+        "max": 0.0043066156307031145,
+        "positive": 3,
+        "negative": 0
+      },
+      "branch_total_contrast": {
+        "n": 3,
+        "mean": 0.003577888795682771,
+        "sd": 0.00048246012982300015,
+        "min": 0.0032756133276590216,
+        "max": 0.004134291792136535,
+        "positive": 3,
+        "negative": 0
+      }
+    },
+    {
+      "domain": "noniid-10-Client_Data",
+      "semantics": "parallel",
+      "kind": "norm",
+      "shrink_lambda": 1.0,
+      "K_effect_raw": {
+        "n": 3,
+        "mean": 0.00286888084887175,
+        "sd": 0.0014666964750467521,
+        "min": 0.0013049581755166795,
+        "max": 0.004213699142278982,
+        "positive": 3,
+        "negative": 0
+      },
+      "K_effect_std": {
+        "n": 3,
+        "mean": 0.0020976007236296335,
+        "sd": 0.0015649431387429905,
+        "min": 0.000310074671645566,
+        "max": 0.0032207324214307276,
+        "positive": 3,
+        "negative": 0
+      },
+      "branch_total_contrast": {
+        "n": 3,
+        "mean": 0.0018307492473568592,
+        "sd": 0.002159321439297208,
+        "min": 0.0005632865555454947,
+        "max": 0.004324002795834558,
+        "positive": 3,
+        "negative": 0
+      }
+    },
+    {
+      "domain": "noniid-10-Client_Data",
+      "semantics": "parallel",
+      "kind": "norm",
+      "shrink_lambda": 30.0,
+      "K_effect_raw": {
+        "n": 3,
+        "mean": 0.0003268685620778644,
+        "sd": 0.0005632732477066473,
+        "min": -0.00021069718751465238,
+        "max": 0.0009127382550024876,
+        "positive": 2,
+        "negative": 1
+      },
+      "K_effect_std": {
+        "n": 3,
+        "mean": 0.0004061471506180414,
+        "sd": 0.00040859600441146084,
+        "min": 3.669379299164888e-05,
+        "max": 0.0008449975340023563,
+        "positive": 3,
+        "negative": 0
+      },
+      "branch_total_contrast": {
+        "n": 3,
+        "mean": 0.0005858627833135177,
+        "sd": 0.0006712860335889888,
+        "min": 0.00014479649394316674,
+        "max": 0.0013584107241567667,
+        "positive": 3,
+        "negative": 0
+      }
+    }
+  ]
+}
+[
+  {
+    "mode": "raw_standard",
+    "shrink_lambda": 0.0,
+    "K_effect_raw": 0.028049100313084756,
+    "K_effect_std": 0.05137327333362751
+  },
+  {
+    "mode": "raw_standard",
+    "shrink_lambda": 1.0,
+    "K_effect_raw": 0.004790502907193221,
+    "K_effect_std": 0.004200535778075221
+  },
+  {
+    "mode": "raw_standard",
+    "shrink_lambda": 10.0,
+    "K_effect_raw": 1.597471970116171e-05,
+    "K_effect_std": 3.582879642908635e-05
+  },
+  {
+    "mode": "signed_log_standard",
+    "shrink_lambda": 0.0,
+    "K_effect_raw": 0.005963059527704632,
+    "K_effect_std": 0.0074133521981359545
+  },
+  {
+    "mode": "signed_log_standard",
+    "shrink_lambda": 1.0,
+    "K_effect_raw": -0.005199138676038643,
+    "K_effect_std": -0.0016571942523628813
+  },
+  {
+    "mode": "signed_log_standard",
+    "shrink_lambda": 10.0,
+    "K_effect_raw": 0.005890411136391808,
+    "K_effect_std": 0.004590544535971445
+  }
+]
+{
+  "capacity_records": 4536,
+  "mechanism_records": 120,
+  "whitening_records": 3960
+}
+{
+  "completed_models_checked": 33,
+  "jobs": [
+    "job_00",
+    "job_01",
+    "job_02",
+    "job_03",
+    "job_04",
+    "job_05",
+    "job_06",
+    "job_07",
+    "job_08",
+    "job_09",
+    "job_10",
+    "job_11",
+    "job_12",
+    "job_13",
+    "job_14",
+    "job_15",
+    "job_16",
+    "job_17",
+    "job_18",
+    "job_19",
+    "job_20",
+    "job_21",
+    "job_22",
+    "job_23",
+    "job_24",
+    "job_25",
+    "job_26",
+    "job_27",
+    "job_28",
+    "job_29",
+    "job_30",
+    "job_31",
+    "job_32"
+  ],
+  "data_files_sha256_checked": 60,
+  "max_independent_numpy_encoder_error": 1.9073486328125e-06,
+  "max_sorted_vs_brute_force_auc_error": 3.3306690738754696e-16,
+  "covariance_quadratic_vs_whitened_comparisons": 660,
+  "max_covariance_quadratic_vs_whitened_auc_error": 0.0,
+  "uniform_scale_and_translation_invariance": true,
+  "source_frozen_hash_matches": true,
+  "frozen_source_files_checked": 3,
+  "covariance_prototype_check": {
+    "frozen_source_files": 3,
+    "models": 18,
+    "rotation_comparisons": 1200,
+    "max_relative_rotation_score_error": 3.960507904580931e-14
+  }
+}
+{"path": "C:\\Users\\dlwls\\OneDrive\\문서\\ChatGPT\\IOT프로젝트2\\output\\pdf\\FedMSE_KMeans_Causality_Research_20261130.pdf", "pages": 17, "chars": 18051}
+C:\Users\dlwls\OneDrive\문서\ChatGPT\IOT프로젝트2\output\figures\kmeans_causality_20261130
+{"state": "awaiting_visual_review", "pdf": "C:\\Users\\dlwls\\OneDrive\\문서\\ChatGPT\\IOT프로젝트2\\output\\pdf\\FedMSE_KMeans_Causality_Research_20261130.pdf", "package": "C:\\Users\\dlwls\\OneDrive\\문서\\ChatGPT\\IOT프로젝트2\\output\\FedMSE_KMeans_Causality_Research_Package_20261130.zip"}

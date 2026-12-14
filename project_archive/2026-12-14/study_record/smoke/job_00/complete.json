@@ -1,0 +1,15 @@
+{
+  "completed_utc": "2026-11-29T17:05:16.558005+00:00",
+  "job": {
+    "domain": "noniid-10-Client_Data",
+    "semantics": "serial",
+    "split": 20261130,
+    "seed": 0,
+    "kind": "norm",
+    "lambda": 10.0,
+    "id": "job_00"
+  },
+  "rows": 36,
+  "weights_sha256": "97d6e9d0cd1404ef4a56ec9508eb58cbc90850e53204d0540fcd72b9664aa62d",
+  "rounds": 1
+}

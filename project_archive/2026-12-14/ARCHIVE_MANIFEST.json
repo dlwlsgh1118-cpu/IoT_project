@@ -1,0 +1,1217 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 80,
+      "sha256": "c2a0eecd6c2b021f4cf2daf2271ed7fa8572428fbaee3e32f03372f68809f0fd"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 47,
+      "sha256": "01575c4488b66ab5fb2960c91b5f64f07ae3c5c378ab6081fb83b16db97cd7ba"
+    },
+    {
+      "path": "ARCHIVE_COVERAGE.json",
+      "bytes": 368659,
+      "sha256": "ea6dad3963248b728ec54f0ec0326e2a7ec03eb6734b29cd4532c71ebb77d403"
+    },
+    {
+      "path": "documents/planning/[사물인터넷]_프로젝트2_수행계획서_8조.docx",
+      "bytes": 230797,
+      "sha256": "32ca1f68a9a3c05ad04a77d99dc4528cf1a06f5f78c46e1ade64503b85df6853"
+    },
+    {
+      "path": "documents/planning/[사물인터넷]_프로젝트2_수행계획서_8조_3대개선_일정수정.docx",
+      "bytes": 230171,
+      "sha256": "11ad1a4ef258046e4739aa8360da97376f6fc2010914145cd79e19a01632387f"
+    },
+    {
+      "path": "documents/planning/[사물인터넷]_프로젝트2_수행계획서_8조_확장일정수정.docx",
+      "bytes": 229710,
+      "sha256": "b735aaab06cebde2c172a80004415efe7ef18d8c98e9c9378c0e4e6de889cb63"
+    },
+    {
+      "path": "documents/presentation_history/alignment_20261122/renders/presentation.pdf",
+      "bytes": 3040216,
+      "sha256": "6d6faea9a891ff66fecbb00ab719f884a62de799181d0b7689aba8fbd7b14d7d"
+    },
+    {
+      "path": "documents/presentation_history/excerpts_20261122/original-text-excerpts.pdf",
+      "bytes": 2100203,
+      "sha256": "de5c8219b55c53d7a0abb22a95d2ea5dc66bfbdef650a24b20baf3f7470e9a48"
+    },
+    {
+      "path": "documents/presentation_history/excerpts_20261122/renders/presentation.pdf",
+      "bytes": 3039249,
+      "sha256": "dd7620b2fc945cb65f3c0cc438b2012f9405ff412b49723a6a736332d12c6721"
+    },
+    {
+      "path": "documents/presentation_history/front_allfigs_20261121/renders/presentation.pdf",
+      "bytes": 2980978,
+      "sha256": "43d38d139fd101823ce48e0bb38a30e23e0d8d88b47e0144492c9e1f368e2484"
+    },
+    {
+      "path": "documents/presentation_history/front_allfigs_20261121/repair/presentation.pdf",
+      "bytes": 2980944,
+      "sha256": "ae3e7d559ce746689adac7a7f0bf39463cf4650f9291f97293e9687b37103033"
+    },
+    {
+      "path": "documents/presentation_history/front_allfigs_20261121/source-excerpts.pdf",
+      "bytes": 2114534,
+      "sha256": "a695686b6160cfd89b4d01677f347413a98c51782373be824ea7c11aea5d5f1b"
+    },
+    {
+      "path": "documents/presentation_history/front_feedback_20261121/iot-devices-excerpt.pdf",
+      "bytes": 435891,
+      "sha256": "9d03c0aeefb20505d9edb05f916c36d31a1de3d2aed882b5953ebf39071f2560"
+    },
+    {
+      "path": "documents/presentation_history/front_feedback_20261121/renders/presentation.pdf",
+      "bytes": 2158199,
+      "sha256": "6365b10ebe230d220927d364249d565e5a426c53b75179db218056c05880a7d9"
+    },
+    {
+      "path": "documents/presentation_history/front_part_20261121/final-renders/presentation.pdf",
+      "bytes": 2106458,
+      "sha256": "9e4cb5e0cbfe0b5e9747fd3da251d9a7d298a1fc1b40d6d7cbf7db99b348d137"
+    },
+    {
+      "path": "documents/presentation_history/front_part_20261121/original-paper-excerpts.pdf",
+      "bytes": 2196584,
+      "sha256": "b79222294504fd3be61761a5b8e8c8b97b1e3b296e236d05e9aa7dbfd47f4fcf"
+    },
+    {
+      "path": "documents/presentation_history/front_part_20261121/source-renders/presentation.pdf",
+      "bytes": 3228939,
+      "sha256": "aea0e96164e5aa4b81a910bd4eb740b7c2d65c2783882f327015e9553122ac65"
+    },
+    {
+      "path": "documents/presentation_history/full_reproduction_20261121/output.pdf",
+      "bytes": 3148159,
+      "sha256": "7f1b04095af9ae37c359b4e7797b7cfb76016bd71e3ed701cfdf15c42e91068d"
+    },
+    {
+      "path": "documents/presentation_history/paper_original_figures_20261121/output.pdf",
+      "bytes": 3050159,
+      "sha256": "b7b08514a5da615342fdf9c88c075ee5c13c3de806544b2f7a98112a64d958b7"
+    },
+    {
+      "path": "documents/presentation_history/presentation_script_20261121/renders/presentation.pdf",
+      "bytes": 2971255,
+      "sha256": "19c4a15e6995d0c085eea090d7244281d83aefd9cafbe78ea1d4548994359613"
+    },
+    {
+      "path": "documents/presentation_history/prior_alignment_20261122/renders/presentation.pdf",
+      "bytes": 3040358,
+      "sha256": "7930e806f1cd52da1889aa96ad11d30ab041580a399a47809ecb7950ef2b22f9"
+    },
+    {
+      "path": "documents/presentation_history/semisupervised_20261122/renders/presentation.pdf",
+      "bytes": 2892950,
+      "sha256": "ad73175015def8d564e46843134165ad998ee1e7e7566f648e6390bc200fda51"
+    },
+    {
+      "path": "documents/presentation_history/slides_jinho_20261119/final.pdf",
+      "bytes": 368725,
+      "sha256": "95d4bea30561c302b9319a37552ac2ef6de047a3aaad83993c60d39c4fbb2fd3"
+    },
+    {
+      "path": "documents/presentation_history/slides_jinho_20261119/output.pdf",
+      "bytes": 368835,
+      "sha256": "ec40df74dfff1ba019d726499d7032d3a3b95a6d6e764d7b4c565f0bed4e1864"
+    },
+    {
+      "path": "documents/presentation_history/slides_jinho_20261119/repro-final.pdf",
+      "bytes": 387505,
+      "sha256": "81d068c2e0ecf7e92a8dc893c711996f092bab9086e4aea783c57d54804fe071"
+    },
+    {
+      "path": "documents/presentation_history/slides_jinho_20261119/source.pdf",
+      "bytes": 306404,
+      "sha256": "f1506e103edb294da3f83d248e4a2a9fcf06bd706e5ded06faf68d7d77a7a5d5"
+    },
+    {
+      "path": "documents/presentation_history/slides_jinho_20261120/final.pdf",
+      "bytes": 496803,
+      "sha256": "fd7be5b5935607aa1ece0adc746405a6b3b82af60aec23e3bc306767e8a08042"
+    },
+    {
+      "path": "documents/presentation_history/slides_jinho_20261120/output.pdf",
+      "bytes": 496805,
+      "sha256": "67b61677d3de262af244ccf6bec05298ca6847064aaf6babdf41449d527ab607"
+    },
+    {
+      "path": "documents/presentation_history/slides_jinho_20261120/source.pdf",
+      "bytes": 390341,
+      "sha256": "a1c80a80d9bf766f740ee0432b8d31ff05f603b81aac6acc84c6445f290e22b7"
+    },
+    {
+      "path": "documents/presentation_history/slides_jinho_clproof_20261120/output.pdf",
+      "bytes": 575283,
+      "sha256": "05f17754d4b06e6fc48d6e313f6cb9602c0c0ea70f463110965dff23b4450580"
+    },
+    {
+      "path": "documents/presentation_history/source_history_20261214.zip",
+      "bytes": 23954147,
+      "sha256": "b26cf06c1079cde4d799379fb1adfa06d16fdcb209e8ec1f8411335444ab63ed"
+    },
+    {
+      "path": "documents/presentation_history/toc_script_review_20261122/renders/presentation.pdf",
+      "bytes": 3042471,
+      "sha256": "77c3bd1edb52c201e17713baa105a4fb0d2fc7e7f71aa1b23d4534108c71a31c"
+    },
+    {
+      "path": "documents/qa/kmeans_report_final_contact.png",
+      "bytes": 860700,
+      "sha256": "3d1be73d1b2c3670d2cd89757396ecf94306de17e5dfca787aaea4cad31aeb02"
+    },
+    {
+      "path": "documents/references/서베이논문.pdf",
+      "bytes": 1249777,
+      "sha256": "8f9b359c5164af68c8f335ce52c101decaf3d255ab0d245c23f5a1fc97f215aa"
+    },
+    {
+      "path": "maintenance/build_closeout.py",
+      "bytes": 15819,
+      "sha256": "cf6b2b08bd375d3e5930e80a7527db8e9c85b5e2faf9481ab40665a5963a1417"
+    },
+    {
+      "path": "maintenance/legacy/kmeans_finish_review.py",
+      "bytes": 4207,
+      "sha256": "78f5ce9da1b9b617d6c9dfc82402f6d6e9afd51b9f4a226880d9118d173bb40b"
+    },
+    {
+      "path": "maintenance/verify_archive.py",
+      "bytes": 4073,
+      "sha256": "e3dff7cdacf8d6899935d2531c56e54b78fd033dc1fbfeaa68580db17fb9f03b"
+    },
+    {
+      "path": "output/FedMSE_KMeans_Causality_Research_20261130.txt",
+      "bytes": 34037,
+      "sha256": "3a5f4531dd5d4210391f1995e37117149a262f81cf61aa22f274f28480fdbddb"
+    },
+    {
+      "path": "output/FedMSE_KMeans_Causality_Research_Package_20261130.zip",
+      "bytes": 7874862,
+      "sha256": "d6c3a5983dac6e61c66af7fb8566309016577044c70e8578c86ebb8bf6112aaa"
+    },
+    {
+      "path": "output/FedMSE_발표대본_20261122.pdf",
+      "bytes": 164379,
+      "sha256": "4c891c542682045a60ac07297137004efa19d2b28d3ff39037a9de0e461ef233"
+    },
+    {
+      "path": "output/FedMSE_발표대본_20261122.txt",
+      "bytes": 16746,
+      "sha256": "08e8a83c4390620b1700e68c9c644665c7bf6f8b302661976751eceedc4a4cd8"
+    },
+    {
+      "path": "output/FedMSE_발표대본_읽기용.pdf",
+      "bytes": 149884,
+      "sha256": "85e8257e083dc07e09f4f8824be1e0090fce8effa3427a91d6b0db776af25f17"
+    },
+    {
+      "path": "output/FedMSE_발표대본_읽기용.txt",
+      "bytes": 12110,
+      "sha256": "43bce2ad3caee88c1034ec8ff175ba6dc50c1c054ba5775331fb1655b4f24d60"
+    },
+    {
+      "path": "output/FedMSE_발표문_이진호_1-17페이지.txt",
+      "bytes": 16973,
+      "sha256": "6e97b66dec6c4d6176e089ce26b7e1e526c61de2afe37f6708d5a866cfa7ce38"
+    },
+    {
+      "path": "output/FedMSE_발표해설_20261122.txt",
+      "bytes": 23008,
+      "sha256": "72819147429c98380ecd836f34011eb3c264abcdd87b46304375129f9f0ed7e2"
+    },
+    {
+      "path": "output/FedMSE_핵심이해_20261122.txt",
+      "bytes": 10750,
+      "sha256": "fca9cf0d28165753e205b23f075aad6798c6c7ec090c845b956c168336a63600"
+    },
+    {
+      "path": "output/figures/kmeans_causality_20261130/01_factorial_control.png",
+      "bytes": 148677,
+      "sha256": "301333706afa1eb3201e0a4360f0b5bf9e797c813ff823bdb1dc07a7ffd8ff1a"
+    },
+    {
+      "path": "output/figures/kmeans_causality_20261130/01_factorial_control.svg",
+      "bytes": 28505,
+      "sha256": "a9409a08405be83ec5352c0c152cabe04faf0284822f709a902f11e9b9a03017"
+    },
+    {
+      "path": "output/figures/kmeans_causality_20261130/02_k_and_covariance.png",
+      "bytes": 211669,
+      "sha256": "4a10ceb6fdf695d1e44eab31a4c7b71e0eeb17c04fa1335b5a2798dd912b3f03"
+    },
+    {
+      "path": "output/figures/kmeans_causality_20261130/02_k_and_covariance.svg",
+      "bytes": 36429,
+      "sha256": "91bff4a0a5849a4a262f1a11f7abaca2cc67ceb8cbeb2ef2f311875e20f12e17"
+    },
+    {
+      "path": "output/figures/kmeans_causality_20261130/03_external_conditions.png",
+      "bytes": 114592,
+      "sha256": "a6e55e28bb58d62586bd3bd16bd70747b36680b1232503f7e6876ee1cb282af9"
+    },
+    {
+      "path": "output/figures/kmeans_causality_20261130/03_external_conditions.svg",
+      "bytes": 15461,
+      "sha256": "55ed854a2fd122fd9788f7aceae367d970ce0240daf8b9c0a82ee1331fb777dd"
+    },
+    {
+      "path": "output/figures/kmeans_causality_20261130/04_operating_tradeoff.png",
+      "bytes": 101294,
+      "sha256": "4ec3547a2a5637e2de0aef79e31047e0370249c89904733e2b8dcdee54c46c27"
+    },
+    {
+      "path": "output/figures/kmeans_causality_20261130/04_operating_tradeoff.svg",
+      "bytes": 15399,
+      "sha256": "0dcc8bd3f013f28c3991f9087aebb115a055141cd340358c7195b138fb948041"
+    },
+    {
+      "path": "output/figures/kmeans_causality_20261130/05_rotation_symmetry.png",
+      "bytes": 78766,
+      "sha256": "67ed1750ef0b3eca587566aaaa6a31c4f1c2d8d0451c17472bac444a39763046"
+    },
+    {
+      "path": "output/figures/kmeans_causality_20261130/05_rotation_symmetry.svg",
+      "bytes": 14886,
+      "sha256": "a1bbd8ed87f724651904681e01ff5a08fb7b8dff9b546e1e7c5e71dc3ca971aa"
+    },
+    {
+      "path": "output/figures/kmeans_causality_20261130/06_unimodal_geometry.png",
+      "bytes": 298854,
+      "sha256": "7aed98a91ed09cb298df1ce26683bf4251c3997ff06e9934cfc8610e0b390c08"
+    },
+    {
+      "path": "output/figures/kmeans_causality_20261130/06_unimodal_geometry.svg",
+      "bytes": 487212,
+      "sha256": "20b23bd81bd2120777135e55050e1b9559b1513c39d06687d9296e9af10d2b05"
+    },
+    {
+      "path": "output/pdf/FedMSE_KMeans_Causality_Research_20261130.pdf",
+      "bytes": 266536,
+      "sha256": "6632179f302cf6c26000f48b84d0a8136ece51c730ce0d841af49622072360c2"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 765,
+      "sha256": "5f338fb7354a9b32302aa42b0e5e3f235923db129c44b8ae93a09027caf3bec7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5630,
+      "sha256": "d0ab439885ef308c74c91d5f545b4d55aace7c68b61ee816ecfbeb9378a8d987"
+    },
+    {
+      "path": "research/kmeans_causality/analyze.py",
+      "bytes": 12000,
+      "sha256": "330cfde0a44e6353c4a56825e12db495a91a4b16c06393d00208fd2fc06511ce"
+    },
+    {
+      "path": "research/kmeans_causality/analyze_latent_geometry.py",
+      "bytes": 4657,
+      "sha256": "1260a63ab0ef85d9ee26effdc9bc993eff50cfda1bc924fbdb6085896636f08a"
+    },
+    {
+      "path": "research/kmeans_causality/build_report.py",
+      "bytes": 53135,
+      "sha256": "3abd32060ebdaf8435547d7aeab1563eb3337952573c469c1e5bf59345ffaede"
+    },
+    {
+      "path": "research/kmeans_causality/covariance_prototype.py",
+      "bytes": 3383,
+      "sha256": "826b597f7b45bce38b3f93397821acb726b1389a7fb8696b3ce08ebe38c453fb"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/branch/FedMSE/Checkpoint/summarize_results_ignore_transition.py",
+      "bytes": 10437,
+      "sha256": "d1039dd47e305de35f2eb4daa20bc7ab5cdcbceb3359a74591ec8e13fc6b1cf3"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/branch/FedMSE/Checkpoint/Summarized/1_overall_summary.csv",
+      "bytes": 519,
+      "sha256": "d552aec2cbced9493f2c891ff2e0fc895606f9370441fbf4d65b48080a666355"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/branch/FedMSE/Checkpoint/Summarized/2_client_final_auc_summary.csv",
+      "bytes": 1107,
+      "sha256": "13203f15de53fb34d1812990f2364d1b5c8750a82f9640e99acd123214397bed"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/branch/FedMSE/Checkpoint/Summarized/3_client_best_auc_summary.csv",
+      "bytes": 1107,
+      "sha256": "886c25e079f46ac0c2cde6b3a250dc21d35a12fcbfd955584fb75b3ae9434269"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/branch/FedMSE/Checkpoint/Summarized/summary_report.md",
+      "bytes": 3540,
+      "sha256": "e9472b22128d88260b1d5674c0bd1abc9e0047519a2f31ec6a304f679f501482"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/branch/FedMSE/Checkpoint/Summarized_ignore_transition/1_overall_summary.csv",
+      "bytes": 613,
+      "sha256": "054b77d7e5007ec5a90682d2ead8d601a8c94f5b934dfccc975884fd21a1676b"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/branch/FedMSE/Checkpoint/Summarized_ignore_transition/2_client_final_auc_summary.csv",
+      "bytes": 1107,
+      "sha256": "13203f15de53fb34d1812990f2364d1b5c8750a82f9640e99acd123214397bed"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/branch/FedMSE/Checkpoint/Summarized_ignore_transition/3_client_best_auc_summary.csv",
+      "bytes": 1107,
+      "sha256": "5bd5bee302d2bdaea85ea67c1aae6f01fbfaca10b147278e5ee81e3a32713e06"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/branch/FedMSE/Checkpoint/Summarized_ignore_transition/summary_report.md",
+      "bytes": 3988,
+      "sha256": "f487d858373b3ba00bd3c26b3918ee36fe5b0126cf3b6e459c31d3991af42a29"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/branch/FedMSE/src/Configuration/scen2-nba-iot-10clients.json",
+      "bytes": 2247,
+      "sha256": "da2d93094fa2ec25020f247a1ac5bed5184a3b2e2fe7a6350de2b5293d4904bc"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/branch/FedMSE/src/Evaluator/evaluator.py",
+      "bytes": 8196,
+      "sha256": "2ab40463859cf260ecd1d19064b2d2043624e943df129a942543bb2d2fd432cb"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/branch/FedMSE/src/main.py",
+      "bytes": 31775,
+      "sha256": "e17188bac30ddf965fb088ffda095264910e03e08c9709d2fb3f7a1e6dd82352"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/branch/FedMSE/src/Model/Centroid.py",
+      "bytes": 1530,
+      "sha256": "a0ce5f6a7fce8eade20f8919b5264d1c613148f5c3b6a070af19b9e5d88c26fd"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/branch/FedMSE/src/Model/Shrink_Autoencoder.py",
+      "bytes": 5457,
+      "sha256": "af2a00dc5bb0c351e881ba76579dcd6979cb89c5536a46019b7ebd45dab4db4f"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/manifest.json",
+      "bytes": 37413,
+      "sha256": "5712fa304abe19437708377ddfc7fe9ebf682da802649c91b41c51365a51519b"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/presentation_live_text_20261130.json",
+      "bytes": 25478,
+      "sha256": "1585ee57e46504e2fa54528e75e3d8d67f6daca37088dc0484b1912b3018db99"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/presentation_text.json",
+      "bytes": 31590,
+      "sha256": "bcc30d4e9bad34596423db6a82ce15a7e01c4800f49c24d6595f70993b9f684a"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_0_FL-IoT_0.5_autoencoder_avg_results.json",
+      "bytes": 5522,
+      "sha256": "0deab5d412b38fcab34c43e7ad980cd9845bf285975d6c0e6fe6b495fe303b93"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_0_FL-IoT_0.5_autoencoder_fedprox_results.json",
+      "bytes": 5030,
+      "sha256": "a9125e4f5578c654449476fd8d67f22c88770d8f3ff43f40bbbc371ad74460e2"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_0_FL-IoT_0.5_autoencoder_mse_avg_results.json",
+      "bytes": 5026,
+      "sha256": "b482f2c367f41504fd52caf4f418dffd5143147449664c84c7ba00072417331a"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_0_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 7031,
+      "sha256": "59b3f2e4d82150b6fe1001661793066c3d189028c55f878221bd9f5b398a1951"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_0_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 8021,
+      "sha256": "dac66627f7935aea77f38115c5a9cd4c01c5ee648a762a34972be41d12525574"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_0_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 8039,
+      "sha256": "4afc420fbf08271dfd04882f2635bf437625e51dbd43446d0fd5a00a3a765898"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_1_FL-IoT_0.5_autoencoder_avg_results.json",
+      "bytes": 4519,
+      "sha256": "3c71438dc0fee57446beb6ad7b81277511e37f4cce79f157a223c6a3a48a5afe"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_1_FL-IoT_0.5_autoencoder_fedprox_results.json",
+      "bytes": 4521,
+      "sha256": "026f3bcdb4a138f25eb8488be7438d7a0c555e791b86a34424d8eb726959cf92"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_1_FL-IoT_0.5_autoencoder_mse_avg_results.json",
+      "bytes": 7545,
+      "sha256": "f6b498c280c1f0ab615ef4858f95e807518033dd63cb319137b4a756b6c18130"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_1_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 1503,
+      "sha256": "fe7cf284e0450fa01955f5438b45c79dd828ea5204c47e238a6903fc458fb197"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_1_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 1504,
+      "sha256": "89f5eb5b96616b1d1c1cffdc95a54ea1592ec14c30861ed25a65d8633c42bf62"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_1_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 1504,
+      "sha256": "662cce3539a610f22c6dba0d05f7e196842ca5a9d6cf86f8bd977669c3599f88"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_2_FL-IoT_0.5_autoencoder_avg_results.json",
+      "bytes": 3515,
+      "sha256": "80f00f3e64b1e3c90355a847d88178c2daf7e3d0a2fc8b75632e5cca1fd7035d"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_2_FL-IoT_0.5_autoencoder_fedprox_results.json",
+      "bytes": 3522,
+      "sha256": "5a773844de782c7ebb63ff515bae5f277503cc70e029f03d39db16895fb6b359"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_2_FL-IoT_0.5_autoencoder_mse_avg_results.json",
+      "bytes": 3522,
+      "sha256": "49f904303481b5f0682a5ee990295faaa83c833dda217570f014b1d7b0916496"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_2_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 2505,
+      "sha256": "5e7a878a08341327604dcac13fa174305fcf3880a76d237ec0ee901df3aee076"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_2_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 2505,
+      "sha256": "a621b035980b1fbdfb587ad615b6da800b018bd912da22e80e0fda874b3cba75"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_2_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 7535,
+      "sha256": "8f3e78fc668791a410753ea842d677a14a44348aa7224ef75307d84051514488"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_3_FL-IoT_0.5_autoencoder_avg_results.json",
+      "bytes": 5027,
+      "sha256": "62bf176c9c49f804b272cab405480eab16bea49ee2f4d46bca8ba77ce40e0ef6"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_3_FL-IoT_0.5_autoencoder_fedprox_results.json",
+      "bytes": 4517,
+      "sha256": "11551bc894aa4bbebe41d149d247b680212deecedd5adc2de223c20cc7ae75f3"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_3_FL-IoT_0.5_autoencoder_mse_avg_results.json",
+      "bytes": 4525,
+      "sha256": "8d64730c49041e9b74f2f2f0fb1fdf90965095f1b26f433cc1be8f623c8bf3bf"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_3_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 6032,
+      "sha256": "0305cd3fb730c53ddcf641240d171445763f55efcfc9eb0b335cbdab74d3d455"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_3_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 6019,
+      "sha256": "7a949e29352297087bf827a202ebcd39eca693d232e5632ac2d7b4b5489c86c4"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_3_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 6029,
+      "sha256": "6c7869d597c4fec6053fe98feb80e99e95035626dfae63583f99e8cc64079dbd"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_4_FL-IoT_0.5_autoencoder_avg_results.json",
+      "bytes": 3015,
+      "sha256": "8d8d27b089d312d32790fb0b0b9a9cf2e189bffa86d8be35480c7c285ef9b208"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_4_FL-IoT_0.5_autoencoder_fedprox_results.json",
+      "bytes": 3014,
+      "sha256": "094b38e4a930f7f781b2753e29d8346507c8694d2dc2000fb4ce4e25b31b27f9"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_4_FL-IoT_0.5_autoencoder_mse_avg_results.json",
+      "bytes": 5531,
+      "sha256": "191dab0cf363f84bdf44d6f8400342db136764379248d3a5f60e97ad29fe653d"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_4_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 1505,
+      "sha256": "c8a410197a44dd53f98d9a5d957b06a879e56f43ef1d9a4edd46d3e77ad62729"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_4_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 2509,
+      "sha256": "73165bcdfa871aabaad632ecf049b410a584634f8a43baf84dd4095b336573e7"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/Baseline_Run_4_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 5523,
+      "sha256": "2b33834497b4e992e7bdfce8b22faa011eaf59912e94d2efb897562dc34ec184"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/DynLam_Run_0_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 10032,
+      "sha256": "133c62c8a29eb30e612dc9ea2815e91036c5c0ab24c45ba2ff6c8cecea87912d"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/DynLam_Run_0_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 8026,
+      "sha256": "dfe4be5ec376b5d14a1649a00743951304f74400c352ec70d1bda641309b23f9"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/DynLam_Run_0_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 10041,
+      "sha256": "3c8d92eb4c7923690c75c8898d6c7cdd742e4722ebf0c89c66dc48d7e896f7eb"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/DynLam_Run_1_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 4518,
+      "sha256": "236456152227d34bd5eeda415059a9d7ea12fa1609c8f55b14162ab2033725c5"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/DynLam_Run_1_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 6532,
+      "sha256": "f485f495a45bf9278fe46e31c91e5c407461bb0b6951e2a7b7872629bdd4308d"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/DynLam_Run_1_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 5011,
+      "sha256": "32699aae1b46898733ec00eb0339b87ca47f65846c683086c92a9b5750cc6972"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/DynLam_Run_2_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 10034,
+      "sha256": "6ec21344a77a678296860490e9085f61e16a37201f73875f41cf3733daa02ad2"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/DynLam_Run_2_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 7526,
+      "sha256": "c4624458990e09272d149aeaa38f0706ea9e7d80da2f02389bf63824da15cf04"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/DynLam_Run_2_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 9527,
+      "sha256": "255326b557a42bdba15cbca1197d1ec90beccf6b9cdf3980a80ebc8a03b4a46f"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/DynLam_Run_3_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 5013,
+      "sha256": "4e2985c1b0efca6168284b9ee163c73f211d545daeaa2e88faec069af500e63c"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/DynLam_Run_3_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 5013,
+      "sha256": "d37044e37ee3750f9cfab3204fec27a2bfdd88e42102667dcb5878e8d909fc6f"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/DynLam_Run_3_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 6013,
+      "sha256": "6628d34d5684b1aba174f4ea055404d72a1a35096d3f3361819084fe4fdf372a"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/DynLam_Run_4_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 3012,
+      "sha256": "fb8e99b66c9bedabae2bbc320a23ca0dbae2b06ebc83a3f285d97c9ef7ce6025"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/DynLam_Run_4_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 4499,
+      "sha256": "ee01c4bccccb84d97c738905a3ae3b3a3c834c49e40aa229f092ee8af8c9b949"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/DynLam_Run_4_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 4519,
+      "sha256": "1795b579dcb064fed89f251f37f28daea51dedb076533bba247ce3aa8a3e4c77"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/FT5_Run_0_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 7032,
+      "sha256": "4e7d23dc100e3aa9acbc1390643fedaed3405d3192adcd1f7dd484d4fc1bc3e8"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/FT5_Run_0_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 8035,
+      "sha256": "5a602fa0adc117e64fbbe6dbac86fcc47464f2b75239d4f03dfc2053c807b1e0"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/FT5_Run_0_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 8042,
+      "sha256": "e9132b25b50eb71224707dc6d31da454e582855981266aebed8a138ffb66e40b"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/FT5_Run_1_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 1503,
+      "sha256": "0a2aed6ed40052bb752196655d4255bc8caa01fbf699a73c2f77e7138a57de67"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/FT5_Run_1_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 1504,
+      "sha256": "ad34f83760f3633f71f58aac4d7d8dc34d8483024bad7068e540e1da582a5152"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/FT5_Run_1_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 1506,
+      "sha256": "5adddad267b0edb77b00e121609a567c500a1a9ded0aaf9e4eae58d2f4041973"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/FT5_Run_2_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 2507,
+      "sha256": "4ab91d3a7b4a09a41544d826506540b3597b7bb28c1490b46a75cdd419ab9039"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/FT5_Run_2_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 2506,
+      "sha256": "6f5ae5f5dca4d9a4bb733901705c021c356911e49cc1aea26916baa45a983a69"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/FT5_Run_2_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 7530,
+      "sha256": "d9de9d16dbc1d688e917b6160dd62128838ca65c207a2f921a25bb8d448633df"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/FT5_Run_3_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 6026,
+      "sha256": "531608f0e17ea052c0df51995d83b4d1a713cfa33445ce0dd2de046f20044cf9"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/FT5_Run_3_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 6022,
+      "sha256": "2baaddabfda200056acbfbab93a0fa95c01378d2d11f4fc177f7413b6f619da7"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/FT5_Run_3_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 6025,
+      "sha256": "502829fe95bfe0b7917f3d4df02872a5e247bf4b8e688aadf8e1cdc0996d0866"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/FT5_Run_4_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 1505,
+      "sha256": "c1295699c7cc0e5594c72930cf4863d3fba47c8a60c3ed74a9561b8ef6b917fc"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/FT5_Run_4_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 2507,
+      "sha256": "04267066b53fcf8342e99a5a20cc590c56ceb7a811819299d735b04b9ac2a5de"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/FT5_Run_4_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 5512,
+      "sha256": "73abece96ed0fe0fcf1e66c7c50726a7584aa5ec2b6cb3125949a71c6f4b1950"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_DynLam_Run_0_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 10048,
+      "sha256": "80d57c8a7e19197c32aa01c2a9282fc324ceed52b769af51986e744fca5f2196"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_DynLam_Run_0_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 8027,
+      "sha256": "557fce7861e3829c244f1043e431c1107a14421cd89cb3e1b03598e61947d662"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_DynLam_Run_0_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 10039,
+      "sha256": "a4e6058f15548bf69b7db099a3c434f2179c510c80bd85059fd84c7f6936a00c"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_DynLam_Run_1_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 4515,
+      "sha256": "9d2883a7e9d79002906b0bc0d5be31333d516303c8e4ed795092e0234f563b7a"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_DynLam_Run_1_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 6527,
+      "sha256": "742a05ab66588c2ac709b01445d1b13f1932e65fe8943900b13c9f953a543c16"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_DynLam_Run_1_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 5025,
+      "sha256": "2788ef4ad84272da481da34a366a7078235dcdccf1473ed90b3e327367cd24a4"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_DynLam_Run_2_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 10031,
+      "sha256": "27dff61c69d48c14c3c070d36bf7466454defe34d41df2d0a6c91fa4b0366628"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_DynLam_Run_2_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 7527,
+      "sha256": "16679f51cce012c2493e6292a7def2564ddc862a2612bfea1508a4ae4e727601"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_DynLam_Run_2_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 9535,
+      "sha256": "8df8e5982987b27f323fe59b22f218e0389b7f00984b1dfb904d9852c20dec41"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_DynLam_Run_3_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 5016,
+      "sha256": "c13a84ee5075de6d54e614a1384dd1fad2e5bfa840201d3fffbec787f6b5d878"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_DynLam_Run_3_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 5012,
+      "sha256": "3686549e73b2665e719c2e5ac8d31ed0e0ba2abefd15357e8d52e698beb7cbef"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_DynLam_Run_3_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 6020,
+      "sha256": "89e53130de9b01dd0b03d4f31da64788b82b6bff41759a18f558d18096849fd4"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_DynLam_Run_4_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 3011,
+      "sha256": "891f77523828e18ce9c433f0e5c6980da09c3d8c27964dc7c220e9f5506bcf3c"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_DynLam_Run_4_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 4515,
+      "sha256": "b0ea992514bd685ab3b4e9c307e83cb3aa497ad381eddffef664fb1a38698474"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_DynLam_Run_4_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 4512,
+      "sha256": "d31dbf26e11a66d519f0520e19d2f8d204153f3b010efad0be268ccc269c9f75"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_Run_0_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 7026,
+      "sha256": "91f36a13ebf59a0ba1cebd425632992a9ad9ad502ba031eddeabd448a99e420e"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_Run_0_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 8033,
+      "sha256": "15a0683b55ec140f9fbcf1738cb687acd413f6753ca1a86f7b8ee366c2e3a95b"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_Run_0_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 8036,
+      "sha256": "e0dc5463f8c84dc2b48eff3caf071d779aa1373b4d43a48094f6a4e1dbe067c2"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_Run_1_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 1502,
+      "sha256": "e85004ed24b677046707f83efcd96d48415e8a58c531e3f0e3d5ac86e80ebd3e"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_Run_1_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 1507,
+      "sha256": "2ea1a43febda7344cfeca88ee4eab9129761b97c14d931aaf1382a2e014d4430"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_Run_1_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 1508,
+      "sha256": "7432437c2020e2cc8d13f074db29f17feb30f4d1d26f4a8503197e4aafb3ee82"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_Run_2_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 2507,
+      "sha256": "4d987896322cb481b81e84fad4586642b09989502db4553f909d9cd9ad997e2d"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_Run_2_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 2504,
+      "sha256": "94d6c54f7ca16ffafe4d9d48332e6a597422fde99ec6eb4a46148928bb13512a"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_Run_2_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 7532,
+      "sha256": "283cca3c7ce987d71dbae69e730ac8c46101b9d372067d3ddc61b096790a80a1"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_Run_3_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 6022,
+      "sha256": "de9a000aabb44c5a8969fbdc74397ebe467064edfe594941ab6957b22d0a370a"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_Run_3_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 6018,
+      "sha256": "47eb90184ec97de93d320c06c3155dbe182e085ebb2136263e4abc74d8408263"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_Run_3_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 6024,
+      "sha256": "044a615f890fef649d03a93c4194068a007610162679e775d61166defd43c9f6"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_Run_4_FL-IoT_0.5_hybrid_avg_results.json",
+      "bytes": 1505,
+      "sha256": "8677d39090940228ff84eacad4a8550f3e11de062815500141e24dc887dec2cf"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_Run_4_FL-IoT_0.5_hybrid_fedprox_results.json",
+      "bytes": 2507,
+      "sha256": "1c07ad34f57a0ae83fe6a91882dd6c06a0f14248f1e96bce6a8a82faf4ef6d2d"
+    },
+    {
+      "path": "research/kmeans_causality/evidence/runs/KMEANS3_Run_4_FL-IoT_0.5_hybrid_mse_avg_results.json",
+      "bytes": 5519,
+      "sha256": "b77f78dde2bbe12f06e222c6b03bbe2d785f846c0ce644b7c0eb78249b0d57c3"
+    },
+    {
+      "path": "research/kmeans_causality/finalize_when_done.py",
+      "bytes": 5990,
+      "sha256": "09de48ebf9ac3fe6111cf0ffb074f79425a464ec8b0338a2fcb5266d194414bd"
+    },
+    {
+      "path": "research/kmeans_causality/frozen_latent_ablation.py",
+      "bytes": 5364,
+      "sha256": "6593d70302fe482a460f6d01dc3a832657b5e1cb8a173f15464653b4361728df"
+    },
+    {
+      "path": "research/kmeans_causality/head_followup_plan.json",
+      "bytes": 978,
+      "sha256": "133d017dd95a24add2654c175933770853acf5cacd3bf05b33ce01586ae9ec0e"
+    },
+    {
+      "path": "research/kmeans_causality/inspect_sources.py",
+      "bytes": 3486,
+      "sha256": "c2924119cec4c20e74cf3976a69355e872c25b89cf19a79523e74a9f241367d0"
+    },
+    {
+      "path": "research/kmeans_causality/make_figures.py",
+      "bytes": 11907,
+      "sha256": "22fe916264b5ecfe31b394b6f538e9811953898949c3f91cad4161a313d267b5"
+    },
+    {
+      "path": "research/kmeans_causality/package_results.py",
+      "bytes": 3810,
+      "sha256": "1922e5bbbef23bb73b7bf83a9ba0f1a9aff6d0cf49ec7bb90bf60fa45bf0f3c9"
+    },
+    {
+      "path": "research/kmeans_causality/prepare_real_data.py",
+      "bytes": 2888,
+      "sha256": "4e71d1a52978aa9ac0b5a8458dfce9703a8712027306fd674c8c1514b2d65037"
+    },
+    {
+      "path": "research/kmeans_causality/READ_ME_FIRST.txt",
+      "bytes": 4504,
+      "sha256": "e2b463c4c3366fb80d3f4252429fa68440755670302aba2aee30389eace9a262"
+    },
+    {
+      "path": "research/kmeans_causality/RESEARCH_NOTES.txt",
+      "bytes": 24005,
+      "sha256": "f3fe8023e0bec6277447af2e49ddd3c349aa4d9b29bf2ea1e79a20e766caa110"
+    },
+    {
+      "path": "research/kmeans_causality/results/aggregation_summary.csv",
+      "bytes": 653,
+      "sha256": "e7164b375a4b584b41b0eaed6f7ebd6f0fbb8e7e8502ca76e45e1b5cdcb77138"
+    },
+    {
+      "path": "research/kmeans_causality/results/analysis.json",
+      "bytes": 19254,
+      "sha256": "b5db8a180958f302e3272fd21247a868231ae0c62e21d218120b0431404f7c7b"
+    },
+    {
+      "path": "research/kmeans_causality/results/covariance_prototype_summary.json",
+      "bytes": 499918,
+      "sha256": "570816e40a5d10471b6768cf8595171ddc67f6b16e6ce5ec874fec51f3e68e31"
+    },
+    {
+      "path": "research/kmeans_causality/results/default_backend_check.json",
+      "bytes": 5360,
+      "sha256": "4f1827ddfd630a8aea8c017df42b64a46453fd9403e4922ca7bb649bd4e1d744"
+    },
+    {
+      "path": "research/kmeans_causality/results/external_summary.json",
+      "bytes": 173455,
+      "sha256": "ee329b2d7fa036b08b01cd5ccf51b6d017348b4fbdf74184e96c90fc761886dd"
+    },
+    {
+      "path": "research/kmeans_causality/results/followup_summary.json",
+      "bytes": 111212,
+      "sha256": "7010b7d7b9865da55caeb1d7c80c9cc3556e1e8b947d2fc208d2833c999ff7b4"
+    },
+    {
+      "path": "research/kmeans_causality/results/geometry_summary.json",
+      "bytes": 203727,
+      "sha256": "abd93b441dd1acd4164224046233d7d9465f7059576e09f3148739cc7525b0a3"
+    },
+    {
+      "path": "research/kmeans_causality/results/latent_geometry.csv",
+      "bytes": 56395,
+      "sha256": "e88a70e9ab63e294f4a35af017d5dfb18fee08c09ba1f2060dc22c0790a02609"
+    },
+    {
+      "path": "research/kmeans_causality/results/overlap_rejection_demo.npz",
+      "bytes": 319290,
+      "sha256": "a42aad01adb581de385c9e800cf4772f2d770a4dcf9c6c3363eeaf22ef5c3dc6"
+    },
+    {
+      "path": "research/kmeans_causality/results/paired_clients.csv",
+      "bytes": 13274,
+      "sha256": "17db7c4a13ef41c9092ce430ceb06196a1c042b116c08ea42c5e014046508778"
+    },
+    {
+      "path": "research/kmeans_causality/results/paired_runs.csv",
+      "bytes": 2146,
+      "sha256": "14628a881ceb1c52ecc43f5e67b310d27aedd04cc483d7c6a0c584b9c0b1301a"
+    },
+    {
+      "path": "research/kmeans_causality/results/real_all_client_metrics.csv",
+      "bytes": 2116823,
+      "sha256": "1d94778a53d10b0d5e9da2e7dd397af7271b1038a4d1b9f6eada330d7d632514"
+    },
+    {
+      "path": "research/kmeans_causality/results/real_job_contrasts.csv",
+      "bytes": 8339,
+      "sha256": "f5b5c752f3fb78eb3317cbda4dd42147f68b1a34f4faac192e37efd48e654bc3"
+    },
+    {
+      "path": "research/kmeans_causality/results/real_method_macros.csv",
+      "bytes": 150692,
+      "sha256": "449747be3a3595488b98ba8e0d01fe077f448e09c645f01eb4c425c1f9438b0b"
+    },
+    {
+      "path": "research/kmeans_causality/results/real_summary.json",
+      "bytes": 452716,
+      "sha256": "008635f83835875eaa50294331de31190a38e683102ddf1f68459cbd0fee7048"
+    },
+    {
+      "path": "research/kmeans_causality/results/rotation_reconstruction_check.json",
+      "bytes": 199,
+      "sha256": "da3c5a7f35f151ea29b701266698f28d9b41f551a9e26e4ca3815555a847bd70"
+    },
+    {
+      "path": "research/kmeans_causality/results/rotation_summary.json",
+      "bytes": 755412,
+      "sha256": "d2c78fbafdab87545ebfbaa258f5f50a582b75207d89b527855cd8f5238df04f"
+    },
+    {
+      "path": "research/kmeans_causality/results/synthetic_frozen_demo.json",
+      "bytes": 5360,
+      "sha256": "4f1827ddfd630a8aea8c017df42b64a46453fd9403e4922ca7bb649bd4e1d744"
+    },
+    {
+      "path": "research/kmeans_causality/results/synthetic_frozen_demo.npz",
+      "bytes": 319290,
+      "sha256": "f0c9bf2a7f76cf95f415b7a6cc655ac734d6c90f3d0df5636d0b7fcbffb47f9f"
+    },
+    {
+      "path": "research/kmeans_causality/results/synthetic_interventions.csv",
+      "bytes": 49714,
+      "sha256": "e3b527808d5fc688d27e33f0826706d7dac217c756b2a8c86a0308d02ecbbe0e"
+    },
+    {
+      "path": "research/kmeans_causality/results/synthetic_summary.csv",
+      "bytes": 5607,
+      "sha256": "c1ae2832dd52eedad11123926a5b841468e9d36fdfb8350cfdecaeefaeee897c"
+    },
+    {
+      "path": "research/kmeans_causality/results/unimodal_covariance_plan.json",
+      "bytes": 1023,
+      "sha256": "08e02b9c68f7b7200332919e3da3ca57ce7f12fde1300f7892887e8123b99410"
+    },
+    {
+      "path": "research/kmeans_causality/results/unimodal_covariance_summary.json",
+      "bytes": 20693,
+      "sha256": "f162084c798ff6ec4c2f07219e5e642e820c70927d820f0e1f7488fe3f977750"
+    },
+    {
+      "path": "research/kmeans_causality/results/verification.json",
+      "bytes": 1149,
+      "sha256": "88559688ea13d47fe8df4f535329f0a41204591d51510d9e59cc54665cc820a8"
+    },
+    {
+      "path": "research/kmeans_causality/results/visual_review.json",
+      "bytes": 1549,
+      "sha256": "c2b9d5a04c7061e3aca12a53e32b3cdc565443e7ac5a9739239f2e4d58eb3877"
+    },
+    {
+      "path": "research/kmeans_causality/results/whitening_summary.json",
+      "bytes": 1710951,
+      "sha256": "5386ed1530ba4521c132c4e8dbf8fbe0866dfc5a3c1e3ba628a8e32c0ccc3e23"
+    },
+    {
+      "path": "research/kmeans_causality/RESUME_RESEARCH_20261130.txt",
+      "bytes": 2517,
+      "sha256": "c6c9f543773336b6bc091bfecced11d5125e9019cbb42a3f34979f6fc32b812c"
+    },
+    {
+      "path": "research/kmeans_causality/run_covariance_prototype.py",
+      "bytes": 8372,
+      "sha256": "c3cebf107fcb9fbd633b9d8a7de9f28f90a908ed7881ad0b712e13b1746d7278"
+    },
+    {
+      "path": "research/kmeans_causality/run_external_rt.py",
+      "bytes": 10581,
+      "sha256": "eba11a54ad4b59fdce53385dc219e7d27bbe8aa880a08736d617001c40e4fe0a"
+    },
+    {
+      "path": "research/kmeans_causality/run_head_followups.py",
+      "bytes": 7702,
+      "sha256": "8a8e148694917b393656b38d5270ae5386c416d0225cbf15acb5922a3926ad27"
+    },
+    {
+      "path": "research/kmeans_causality/run_real_campaign.py",
+      "bytes": 21350,
+      "sha256": "ad3c34959b06909c7e13ecac642298cca8874f783478b1d9a7b2de81845c2224"
+    },
+    {
+      "path": "research/kmeans_causality/run_rotation_control.py",
+      "bytes": 4393,
+      "sha256": "d6984607f21064fe788dec887d2387471b633bed52a5935dc4c68fa9302c0181"
+    },
+    {
+      "path": "research/kmeans_causality/run_whitening_control.py",
+      "bytes": 4360,
+      "sha256": "ae297b10268fd3ce50d394efc8db4953f1aa4ac2138914b103e76fca20fee200"
+    },
+    {
+      "path": "research/kmeans_causality/summarize_external.py",
+      "bytes": 3011,
+      "sha256": "7c02a865ddb6d5c929e6ba53968516dced9499ca688e0276231c8eaff14161f0"
+    },
+    {
+      "path": "research/kmeans_causality/summarize_followups.py",
+      "bytes": 4801,
+      "sha256": "d94e5ea9f2e241e9536f929284a437a2a3e2011aab57576556cb74928662322b"
+    },
+    {
+      "path": "research/kmeans_causality/summarize_real_campaign.py",
+      "bytes": 4508,
+      "sha256": "b3a4ce3e35021a3698b731538a80baec291f6d2e79aa5ef152c3fbab102fcf62"
+    },
+    {
+      "path": "research/kmeans_causality/summarize_rotation.py",
+      "bytes": 2707,
+      "sha256": "1357fdf049d079231930eb375131d68ccd8af42e97bb567acabff584b33e8890"
+    },
+    {
+      "path": "research/kmeans_causality/unimodal_covariance_control.py",
+      "bytes": 3453,
+      "sha256": "e090715f8c3b95bb401389f2ddc8a1acf3a3bbf5fce61e248cbf1443791f6f8e"
+    },
+    {
+      "path": "research/kmeans_causality/verify_campaign.py",
+      "bytes": 6541,
+      "sha256": "40b076e4fe874db0643053fdff6ef52eb78d4ff3c2d5ac4453f31d2e2209ad2e"
+    },
+    {
+      "path": "research/kmeans_causality/verify_rotation_reconstruction.py",
+      "bytes": 2084,
+      "sha256": "fdda5d97e8c9b5f9bb96309641cad67f75d6c166893446c7adbbaf390416cc73"
+    },
+    {
+      "path": "study_record/campaign_v1/source_snapshot/analyze.py",
+      "bytes": 12000,
+      "sha256": "330cfde0a44e6353c4a56825e12db495a91a4b16c06393d00208fd2fc06511ce"
+    },
+    {
+      "path": "study_record/campaign_v1/source_snapshot/evidence/branch/FedMSE/src/Model/Shrink_Autoencoder.py",
+      "bytes": 5457,
+      "sha256": "af2a00dc5bb0c351e881ba76579dcd6979cb89c5536a46019b7ebd45dab4db4f"
+    },
+    {
+      "path": "study_record/campaign_v1/source_snapshot/run_real_campaign.py",
+      "bytes": 21350,
+      "sha256": "ad3c34959b06909c7e13ecac642298cca8874f783478b1d9a7b2de81845c2224"
+    },
+    {
+      "path": "study_record/campaign_v1_console.log",
+      "bytes": 273683,
+      "sha256": "ded2b0145e912ee0edfef767189d4e382aa80eef0799349b2f90afdd69847137"
+    },
+    {
+      "path": "study_record/covariance_prototype_v1_console.log",
+      "bytes": 2217,
+      "sha256": "15c7a1cd0a08e9489aeff898d1de6b95c9f3cba476001068a309a99fcf29cd2a"
+    },
+    {
+      "path": "study_record/data/extraction_manifest.json",
+      "bytes": 13574,
+      "sha256": "761eaaa19089232a9a26e7552df02ff14b1c424ff6a7dde15df2388df80e0cdf"
+    },
+    {
+      "path": "study_record/external_rt_v1_console.log",
+      "bytes": 2015,
+      "sha256": "10c19f3c1c87741caaea1421f3521d78a7390f77dd9eb05a263116f839daa5f8"
+    },
+    {
+      "path": "study_record/finalization_status.json",
+      "bytes": 1546,
+      "sha256": "c97c96ecfd042fed0d43376029b9e45d2d67c30940c45334d573f534a7cead09"
+    },
+    {
+      "path": "study_record/finalizer_console.log",
+      "bytes": 14140,
+      "sha256": "f6da9e0a33fb3ddeaf9b7649f2eff094284e2924f96ce323e2055a64037ce3fd"
+    },
+    {
+      "path": "study_record/head_followups_v1_console.log",
+      "bytes": 3780,
+      "sha256": "b9bc4b7951ca32a97fc1c2bbfb16c2d9892a75071ec17b3308577975a34b3a2b"
+    },
+    {
+      "path": "study_record/rotation_control_v1_console.log",
+      "bytes": 294,
+      "sha256": "8921f9d1b5742b0d1cff99c245dac76f99f63e0ea33602450f9e06e40e025c71"
+    },
+    {
+      "path": "study_record/smoke/job_00/client_01_metrics.json",
+      "bytes": 17116,
+      "sha256": "075619c6beb1ffa30eb15c6d68fc0af527124330f9c2f2d1b631e88a218ade03"
+    },
+    {
+      "path": "study_record/smoke/job_00/client_02_metrics.json",
+      "bytes": 17151,
+      "sha256": "3c40ff023f47c10e45f6becd28eb909a938a09a3923c577117d8ea48827e0988"
+    },
+    {
+      "path": "study_record/smoke/job_00/complete.json",
+      "bytes": 367,
+      "sha256": "e1286d7258638394ae5143c19845673c301adafe1b1e97ec8c6f6fca24dff967"
+    },
+    {
+      "path": "study_record/smoke/job_00/history.json",
+      "bytes": 324,
+      "sha256": "a5e9cce27cdd5b8239e94d71c2a7613bbf6ab9587647c1b14ec3a57a15bf4894"
+    },
+    {
+      "path": "study_record/smoke/job_00/latents/row_counts.json",
+      "bytes": 612,
+      "sha256": "14e35b59c2767da83272103c5820c01e350e1dfad598b1c8e19477762a061470"
+    },
+    {
+      "path": "study_record/smoke/job_00/metrics.json",
+      "bytes": 34264,
+      "sha256": "17aa6359356e727614cfd4509cddf756a59c983683e1def23b6c9af7fb03701b"
+    },
+    {
+      "path": "study_record/smoke/job_00/split_ids.json",
+      "bytes": 23742,
+      "sha256": "11052e4a683960c35c3c3a134b69bce6f708610c55b42c56d172be6e75dcc187"
+    },
+    {
+      "path": "study_record/smoke/protocol_frozen.json",
+      "bytes": 1974,
+      "sha256": "092372b4276d786e92702b3b8694f29f05931994ffdc7c99ac141e803c23e8b9"
+    },
+    {
+      "path": "study_record/smoke/status.json",
+      "bytes": 151,
+      "sha256": "f5c93457145dd5754b8bb099eb41a0a666d9b1dbc115075bdeba3c61f2f75dc6"
+    },
+    {
+      "path": "study_record/whitening_control_v1_console.log",
+      "bytes": 2700,
+      "sha256": "228cccbdce3ed26e088cd04ca2b334f004dfd8e0b6c3e4a754ccb2a7b8996bc7"
+    }
+  ],
+  "secret_scan": "No matches for private-key material, supported API-token patterns, AWS access IDs or literal assigned secrets in archived text and research ZIP text members."
+}

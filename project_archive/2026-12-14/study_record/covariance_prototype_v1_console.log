@@ -1,0 +1,66 @@
+{"job": "job_00", "client_metric_records": 40}
+{"job": "job_01", "client_metric_records": 80}
+{"job": "job_02", "client_metric_records": 120}
+{"job": "job_03", "client_metric_records": 160}
+{"job": "job_04", "client_metric_records": 200}
+{"job": "job_05", "client_metric_records": 240}
+{"job": "job_06", "client_metric_records": 280}
+{"job": "job_07", "client_metric_records": 320}
+{"job": "job_08", "client_metric_records": 360}
+{"job": "job_09", "client_metric_records": 400}
+{"job": "job_10", "client_metric_records": 440}
+{"job": "job_11", "client_metric_records": 480}
+{"job": "job_12", "client_metric_records": 520}
+{"job": "job_13", "client_metric_records": 560}
+{"job": "job_14", "client_metric_records": 600}
+{"job": "job_15", "client_metric_records": 640}
+{"job": "job_16", "client_metric_records": 680}
+{"job": "job_17", "client_metric_records": 720}
+{
+  "exploratory": true,
+  "models": 18,
+  "records": 720,
+  "summary": [
+    {
+      "k": 1,
+      "radius_correction": false,
+      "models": 18,
+      "auc": 0.9755621761894735,
+      "old_fpr": 0.04699754814380769,
+      "new_fpr": 0.11314565169991202,
+      "tpr": 0.8755572078286005
+    },
+    {
+      "k": 1,
+      "radius_correction": true,
+      "models": 18,
+      "auc": 0.9755621761894735,
+      "old_fpr": 0.04699754814380769,
+      "new_fpr": 0.11314565169991202,
+      "tpr": 0.8755572078286005
+    },
+    {
+      "k": 3,
+      "radius_correction": false,
+      "models": 18,
+      "auc": 0.976511544973214,
+      "old_fpr": 0.048127674116929246,
+      "new_fpr": 0.11572084308949737,
+      "tpr": 0.8798394511017614
+    },
+    {
+      "k": 3,
+      "radius_correction": true,
+      "models": 18,
+      "auc": 0.976925576230108,
+      "old_fpr": 0.047495615101647265,
+      "new_fpr": 0.11712855378009815,
+      "tpr": 0.8827150365320451
+    }
+  ],
+  "full_refit_rotation_comparisons": 1200,
+  "max_relative_rotation_score_error": 3.960507904580931e-14,
+  "max_abs_rotation_auc_delta": 0.0,
+  "max_previous_whitening_auc_error": 0.0,
+  "caveat": "Coordinate invariance is an algebraic property, not AUC superiority, novelty or a distribution-shift false-alarm guarantee."
+}
